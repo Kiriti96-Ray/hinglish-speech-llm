@@ -1,0 +1,432 @@
+{
+  "metrics": {
+    "wer": 0.5013227513227513,
+    "cer": 0.39839786381842457,
+    "switch_boundary_acc": 0.6447761194029851,
+    "english_term_recall": 0.6145251396648045,
+    "script_consistency": 1.0,
+    "num_samples": 60.0
+  },
+  "samples": [
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7368421052631579,
+      "reference": "लिबर ऑफिस impress में एक प्रस्तुति document बनाना और बुनियादी formatting के इस spoken tutorial में आपका स्वागत है",
+      "prediction": "लिबर ऑफिस में एक प्रत्येक document बनाना और भुनाईयों के स्पॉटन ट्यूटोमेडी मेथड मेलबर्न ऑप्शन तौर पर आपका स्वाग"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.9411764705882353,
+      "reference": "यहाँ हम अपने ऑपरेटिंग सिस्टम के रूप में gnu/linux और लिबरऑफिस वर्जन 334 का उपयोग कर रहे हैं",
+      "prediction": "यहाँ हम अपने operating system के रूप में gnu linux और libreoffice version 314 का प्रयोग कर चुके हैं"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7333333333333333,
+      "reference": "चलिए अपनी प्रस्तुति प्रेजैटेशन sample impress open करते हैं जिसे पिछले tutorial में बनाया था",
+      "prediction": "चलिए अपनी प्रत्येक समय sample imp+open करते हैं जो इस पिछले tutorial में बनाई गई"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.8888888888888888,
+      "reference": "चलिए देखते हैं कि screen पर क्या क्या है",
+      "prediction": "चलिए देखते हैं कि screen पर क्या कहा हूँ"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.9285714285714286,
+      "reference": "मध्य में हम खाली जगह देखते है जोकि workspace है जहाँ हम काम करेंगे",
+      "prediction": "मध्य में हम खारे जगह देखते हैं जो कि workspace हॉन"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7333333333333333,
+      "reference": "जैसे कि आप देख सकते हैं workspace में 5 tabs हैं जिन्हें view buttons कहते हैं",
+      "prediction": "जैसे आप देख सकते हैं workspace में 5 tabs हॉनगी"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.8,
+      "reference": "फिलहाल normal टैब चुनित हैं",
+      "prediction": "फिर हाथ नीचे दूर से चुनते हैं"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7777777777777778,
+      "reference": "यह मुख्य view है अलगअलग slides बनाने के लिए",
+      "prediction": "यह मौका view है अच्छे साइट्स बनाने के लिए"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.625,
+      "reference": "outline view प्रत्येक slide के outline format में विषय शीर्षक bulleted और क्रमांकित सूचियाँ बताता है",
+      "prediction": "output view पत्र चिन्हकारी बुलेट और कमांड़ेशियल सूची भी देता है"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7222222222222222,
+      "reference": "notes view प्रत्येक slide में notes जोड़ने की सुविधा देता है जोकि प्रस्तुतिकरण के वक्त नज़र नहीं the",
+      "prediction": "notes view प्रत्येक slide में notes जोड़ने की सुविधा देता है जिसकी प्रस्तुतिकरण के विपरीत नहीं आती"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7142857142857143,
+      "reference": "handout view slides को हैन्डाउट के रूप में print करने की सुविधा देता है",
+      "prediction": "heading view slides को heading के रूप में print करना"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.8666666666666667,
+      "reference": "यहाँ हमें एक पेज पर कितने slides print करने हैं इसका चुनाव कर सकते हैं",
+      "prediction": "यहाँ हमें एक पेज पर कितना slide print करने हैं इसका चुनाव करें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.5,
+      "reference": "slide sorter view slides की थम्बनेल बताता है",
+      "prediction": "slides viewer slides की घटनालेन्द्र पता और विकल्प बदलने के लिए"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.6,
+      "reference": "अब फिर से normal view button पर click करते हैं",
+      "prediction": "अब इसे normal view mode पर क्लिक करें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7777777777777778,
+      "reference": "screen की बाईं ओर आप slides pane देखते हैं यह प्रस्तुति में slides के थम्बनेल सम्मिलित करता है",
+      "prediction": "screen की बाएँ ओर आप slides पेन देखते हैं या प्रस्तुति में slides के थमनलेम समिट करता हौँ"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.75,
+      "reference": "दाएँ तरफ tasks pane हैं जिसमें अनुभाग है",
+      "prediction": "दायीं तरफ test space है जिसमें अनुभाग हॉल"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.9090909090909091,
+      "reference": "लेआउट्स section में पहले से ही कुछ सैम्पल लेआउट्स मौजूद हैं",
+      "prediction": "layout section में पहले ही कुछ साबित हो जाएँ"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 1.0,
+      "reference": "हम उनका उपयोग ऐसे ही कर सकते हैं या आवश्यकता अनुसार कुछ बदलाव करके उपयोग कर सकते हैं",
+      "prediction": "हम उसका उपयोग ऐसे ही कर सकते हैं यात्रियों को अवश्य देखने के लिए इसे बदलना चाहिए"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.8571428571428571,
+      "reference": "जैसे जैसे हम इन tutorial में आगे बढ़ेंगे इन sections को विस्तार में देखेंगे",
+      "prediction": "इस tutorial को बदलकर प्रयोग कर सकते हैं जैसे जबसे हम इन tutorials में आए भी हमने इस tutorial मेला दिया"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7727272727272727,
+      "reference": "चलिए अब सीखते हैं कि कैसे slide को insert करें यानि जोड़ें slides pane में दूसरी slide पर क्लिक करके उसे चुनें",
+      "prediction": "चलिए देखते हैं कि कैसे slide को insert करें यानी जोड़ें slides पेज मेंदूँगा slides प्लेईमेंट मेथड बनावट के slide पर click करके"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.5714285714285714,
+      "reference": "अब insert और slide पर click करें",
+      "prediction": "अब insert और slide पर click करें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.8666666666666667,
+      "reference": "हम देखते हैं कि दूसरी slide के बाद एक नई खाली slide जुड़ गई है",
+      "prediction": "हम देखते हैं कि दूसरी slide के बाद एक अलग slide जोड़ गयी हूँ"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.6,
+      "reference": "slide पर शीर्षक लिखने के लिए टेक्स्टबार में click to add title पर click करें",
+      "prediction": "slide पर शीर्षक को लिखने के लैंग्ड हमें text bar में click करते है"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.46153846153846156,
+      "reference": "अब short term strategy type करें और text box के बाहर click करें",
+      "prediction": "अब शोर्ट term structure type करें और text box के बाहर click करके enter करते हैं"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 1.0,
+      "reference": "अतः शीर्षक इस तरह से जोड़ सकते हैं",
+      "prediction": "अतः शीर्षक इस तरह से जोड़ा हुआ है"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.9230769230769231,
+      "reference": "यहाँ दो तरीके है जिससे हम slide की प्रतिलिपि डुप्लिकेट बना सकते हैं",
+      "prediction": "यहाँ दो तरीके हैं जिसमें हम slash की पतलीभुज बन सकते हो"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.6875,
+      "reference": "पहले तरीके को देखते हैं insert पर click करें और फिर duplicate slide पर click करें",
+      "prediction": "पहले तरीके को देखते हैं insert पर click करें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.8421052631578947,
+      "reference": "हम देख सकते हैं कि एक नई duplicate slide हमारी पहली बनाई गई slide के बाद जोड़ी गई है",
+      "prediction": "हम देख सकते हैं कि एक नयी duplicate slide पर click करें हम डाल सका हूँगा कि पहली बनाये slide के बाद जोड़ी गई हॉट विक्रेता"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.5333333333333333,
+      "reference": "या तो workspace pane में जाकर slide sorter क्लिक करके slide sorter view पर जाएँ",
+      "prediction": "यहाँ रॉक space पेज में जाकर slides to copy करके slides to view पर जा चुके हैं"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.9411764705882353,
+      "reference": "अब सातवीं स्लाइड को कॉपी करें स्लाइड पर राइट क्लिक करें और कांटेक्स्ट मेन्यू से copy चुनें",
+      "prediction": "अब सत्तर slide को copy करें slide पर right click कर दें और context menu से copy चुनें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.9,
+      "reference": "आखरी स्लाइड पर राइट क्लिक करें paste पर क्लिक करें",
+      "prediction": "आखिरी slide पर right click करें और paste पर click किएँ"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.5,
+      "reference": "after चुनें और ok click करें",
+      "prediction": "अपराध्यक्ष चुनें और ok click करें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 1.0,
+      "reference": "प्रेसेंटेशन के अंत में आपने स्लाइड की एक कॉपी बना ली है",
+      "prediction": "अब अपनी स्लाइडिंग के अंत में आप slide की एक बार click करें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 1.0,
+      "reference": "चलिए अब फोंट्स और फोंट्स को फॉर्मेट करने के कुछ तरीके देखते हैं",
+      "prediction": "चलिए हमारे लिटेबल की एक copy बनाया है"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.5833333333333334,
+      "reference": "long term goal नामक slide पर double क्लिक करके उसे चुनते हैं",
+      "prediction": "longtomg longtomg नामक slide पर double click करके उसे चुनते हैं"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.9333333333333333,
+      "reference": "body टेक्स्ट बॉक्स पर क्लिक करें और पुरे टेक्स्ट को चुनें अब इसे डिलीट करें",
+      "prediction": "अब पूरे text को बदलें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7272727272727273,
+      "reference": "libreoffice writer documents में font का प्रकार और font size को जिस प्रकार बदला था यहाँ भी वैसे ही कर सकते हैं",
+      "prediction": "documents में font का प्रकार और font size को जिस प्रयान्त बदलता है यहाँ भी ऐसे ही कर सकता था"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.5,
+      "reference": "text की एक line चुनें text format टूलबार में font type को albany से arial black में बदलें",
+      "prediction": "text के लिए एक line चुनें text format toolbar में font type को alebene से अर्याबलग्न मेमबैंड दबाएँ"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7142857142857143,
+      "reference": "और font size को 32 से 40 में बदलें",
+      "prediction": "अब font size को 12 से 40 में बदलें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.625,
+      "reference": "text box से बाहर कहीं भी click करें",
+      "prediction": "text box से भर कहीं भी click करें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.8571428571428571,
+      "reference": "ध्यान दें कि font बदल गई है",
+      "prediction": "ध्यान दें कि font बदल गयी है"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7142857142857143,
+      "reference": "हम main menu से format पर क्लिक करके और फिर character option पर क्लिक करके भी font को बदल सकते हैं",
+      "prediction": "हम main menu से format पर click करके और फिर character option पर क्लिक करते हैं"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 1.0,
+      "reference": "यह एक डायलॉग बॉक्स खोलेगा जिसमें हम अपनी आवश्यकतानुसार फॉन्ट स्टाइल और साइज़ सेट कर सकते हैं",
+      "prediction": "यह एक dialog box खुलेगा जिसमें हम अपनी आवश्यकताओं को बदल सकते हैं"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 1.0,
+      "reference": "इस डायलॉग बॉक्स को बंद करते हैं",
+      "prediction": "अतः यह हमारे साथ font style और size set करना है"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.5625,
+      "reference": "font का color बदलने के लिए हम development up to present नामक slide को चुनते हैं",
+      "prediction": "font का खाली बदलने के लिए हम default to present named slide को चुनते हैं"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.6428571428571429,
+      "reference": "body text box पर click करते हैं और फिर सारे text को चुनते हैं",
+      "prediction": "book text box पर क्लिक करते हैं और फिर से सारी text को चुनते थे"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.6470588235294118,
+      "reference": "font color icon के पास में डाउन arrow पर click करें और जो चाहिए वो color चुनें",
+      "prediction": "font color icon के पास में down arrow पर click करें और जो चाहिए वो colour चुनें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.625,
+      "reference": "text box के बाहर कहीं भी click करें",
+      "prediction": "अब इसे सेट करना है"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.8333333333333334,
+      "reference": "colour में हुए बदलाव को देखें",
+      "prediction": "libra office documents में जिसका नाम है बदलाव को देखें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7272727272727273,
+      "reference": "libreoffice documents में जिस प्रकार से bold italics और underline जैसे formatting की थी यहाँ भी उसी प्रकार से कर सकते हैं",
+      "prediction": "इस तरह में जिस प्रकार से bold italic और underline जैसे formatting की थी यहाँ भी उस प्राकृति से कर सकते हैं"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.6,
+      "reference": "recommendations नामक slide को चुनें",
+      "prediction": "अब इसे देखना है"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.5,
+      "reference": "body text box पर click करें और text की एक line चुनें",
+      "prediction": "ball text box पर click करें और texts की एक line चुनें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.4444444444444444,
+      "reference": "अब bold italics और underline icons पर click करें",
+      "prediction": "अब bold italic और underline icon पर click करें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.625,
+      "reference": "text box के बाहर कहीं भी click करें",
+      "prediction": "text box के बाहर कहीं भी click करें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.8571428571428571,
+      "reference": "text में हुए बदलाव पर ध्यान दें",
+      "prediction": "text में हुए बदलाव पर ध्यान दें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.8888888888888888,
+      "reference": "अब हम इस tutorial की समाप्ति की ओर हैं",
+      "prediction": "अब हम इस tutorial के समाप्ति की ओर हैं"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 1.0,
+      "reference": "इस व्यापक नियत कार्य की कोशिश करें",
+      "prediction": "इस व्यापक नियत कार्य की कोशिश करें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 1.0,
+      "reference": "एक नयी प्रस्तुति बनाए",
+      "prediction": "एक नयी प्रतिशत बनाएँ"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 0.7777777777777778,
+      "reference": "तीसरी और चौथी slide के बीच एक slide जोड़ें",
+      "prediction": "3rd और 40th slide के बीच एक slide जोड़ें"
+    },
+    {
+      "task": "mixed_asr",
+      "source": "dianavdavidson/MUCS-Hinglish",
+      "hindi_ratio": 1.0,
+      "reference": "प्रस्तुति के अंत में चौथी स्लाइड की एक कॉपी बनाए",
+      "prediction": "अब अपनी स्थिति के अंत में 40 slides की एक copy बनायें"
+    }
+  ]
+}

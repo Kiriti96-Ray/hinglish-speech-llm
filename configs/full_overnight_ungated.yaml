@@ -1,0 +1,60 @@
+experiment_name: full_whisper_qwen_hinglish
+model_id: whisper-qwen
+audio_encoder_id: openai/whisper-small
+llm_id: Qwen/Qwen2.5-1.5B-Instruct
+stack_factor: 8
+train_projector: true
+arch_mode: switch_hyper
+dtype: bfloat16
+device: mps
+
+# LoRA & Architectural Modules
+lora_rank: 8
+lora_alpha: 16.0
+lora_dropout: 0.05
+target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+accent_rank: 2
+early_whisper_layer: 4
+hyper_hidden_dim: 192
+router_temperature: 1.0
+
+# Losses
+ortho_loss_weight: 0.05
+route_loss_weight: 0.20
+balance_loss_weight: 0.02
+
+# Data (Full Hinglish streaming on Mac GPU)
+train_dataset: dianavdavidson/MUCS-Hinglish
+train_split: train
+extra_train_dataset: null
+extra_train_samples: 0
+eval_dataset: dianavdavidson/MUCS-Hinglish
+eval_split: test
+max_train_samples: 2000
+max_eval_samples: 60
+max_audio_seconds: 15.0
+streaming: true
+tasks:
+  - mixed_asr
+  - roman_asr
+  - en_translate
+  - spoken_qa
+
+# Optimization + Live TensorBoard
+batch_size: 1
+grad_accum_steps: 16
+num_epochs: 2
+learning_rate: 2.0e-4
+weight_decay: 0.01
+warmup_ratio: 0.05
+max_grad_norm: 1.0
+log_every: 10
+eval_every: 400
+output_dir: runs/full_hinglish_mps
+tensorboard: true
+tensorboard_dir: runs/tb/full_mps
+seed: 42

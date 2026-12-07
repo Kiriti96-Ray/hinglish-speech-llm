@@ -1,0 +1,26 @@
+{
+  "Static LoRA (r=24)": {
+    "wer": 0.9537037037037037,
+    "cer": 0.8042723631508678,
+    "switch_boundary_acc": 0.09253731343283582,
+    "english_term_recall": 0.03910614525139665,
+    "script_consistency": 1.0,
+    "num_samples": 60.0
+  },
+  "Utterance Zipper-LoRA": {
+    "wer": 1.0052910052910053,
+    "cer": 0.8309746328437917,
+    "switch_boundary_acc": 0.020895522388059702,
+    "english_term_recall": 0.0,
+    "script_consistency": 1.0,
+    "num_samples": 60.0
+  },
+  "SwitchHyper (Ours)": {
+    "wer": 0.9616402116402116,
+    "cer": 0.7829105473965287,
+    "switch_boundary_acc": 0.09850746268656717,
+    "english_term_recall": 0.061452513966480445,
+    "script_consistency": 1.0,
+    "num_samples": 60.0
+  }
+}

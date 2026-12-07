@@ -1,0 +1,50 @@
+experiment_name: mini_switch_hyper
+model_id: fixie-ai/ultravox-v0_5-llama-3_2-1b
+arch_mode: switch_hyper
+dtype: bfloat16
+device: auto
+
+# LoRA & Architectural Modules
+lora_rank: 8
+lora_alpha: 16.0
+lora_dropout: 0.05
+target_modules:
+  - q_proj
+  - v_proj
+  - o_proj
+accent_rank: 2
+early_whisper_layer: 6
+hyper_hidden_dim: 128
+router_temperature: 1.0
+
+# Losses
+ortho_loss_weight: 0.05
+route_loss_weight: 0.15
+balance_loss_weight: 0.02
+
+# Data (Fast mini end-to-end verification)
+train_dataset: dianavdavidson/MUCS-Hinglish
+train_split: train
+eval_dataset: dianavdavidson/MUCS-Hinglish
+eval_split: test
+max_train_samples: 400
+max_eval_samples: 80
+max_audio_seconds: 12.0
+streaming: true
+tasks:
+  - mixed_asr
+  - roman_asr
+  - en_translate
+
+# Optimization (MPS-safe memory profile)
+batch_size: 1
+grad_accum_steps: 8
+num_epochs: 1
+learning_rate: 2.0e-4
+weight_decay: 0.01
+warmup_ratio: 0.05
+max_grad_norm: 1.0
+log_every: 10
+eval_every: 100
+output_dir: runs/mini_switch_hyper
+seed: 42
