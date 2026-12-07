@@ -15,12 +15,11 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from switch_hyper_ultravox.config import SwitchHyperConfig
 from switch_hyper_ultravox.data import (
-    HinglishSample,
     build_task_prompt_and_target,
     resample_audio_to_16k,
 )
 from switch_hyper_ultravox.runtime import (
-    evaluate_samples,
+    transcribe,
     load_ultravox_components,
     resolve_device,
     resolve_dtype,
@@ -77,30 +76,15 @@ def main() -> None:
     audio_arr = load_wav_mono_16k(args.audio)
     qa = (args.question, "") if args.question else None
     prompt, _ = build_task_prompt_and_target(transcript="", task=args.task, qa_pair=qa)
-    sample = HinglishSample(
-        audio=audio_arr,
-        sampling_rate=16000,
-        transcript="",
-        task=args.task,
-        prompt=prompt,
-        target="",
-        hindi_ratio=0.5,
-        source=str(args.audio),
+    prediction = transcribe(
+        model, processor, audio_arr, prompt, device,
+        max_new_tokens=args.max_new_tokens, float_dtype=dtype,
     )
-
-    _, records, alpha_viz = evaluate_samples(
-        model,
-        processor,
-        [sample],
-        device=device,
-        max_new_tokens=args.max_new_tokens,
-        float_dtype=dtype,
-    )
-    prediction = records[0]["prediction"]
+    alpha_viz = model._last_audio_alpha
     print(f"[{args.task}] Prediction:\n{prediction}")
     if args.plot_router and alpha_viz is not None:
         out_png = plot_router_trajectory(
-            alpha_viz,
+            alpha_viz[0].detach().float().cpu().numpy(),
             args.plot_router,
             title=f"Sub-Utterance Routing ({Path(args.audio).name})",
             transcript=prediction,

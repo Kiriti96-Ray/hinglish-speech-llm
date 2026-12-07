@@ -134,6 +134,46 @@ def move_batch_to_device(
 
 
 @torch.no_grad()
+def transcribe(
+    model: SwitchHyperUltravoxWrapper,
+    processor: Any,
+    audio: np.ndarray,
+    prompt: str,
+    device: torch.device,
+    max_new_tokens: int = 96,
+    float_dtype: Optional[torch.dtype] = None,
+) -> str:
+    """Decode one clip without needing a reference transcript."""
+    model.eval()
+    collator = HinglishCollator(processor)
+    prompt_text, _ = collator._format_chat(prompt, target=None)
+    inputs = processor(
+        text=[prompt_text],
+        audio=[audio],
+        sampling_rate=16000,
+        return_tensors="pt",
+    )
+    inputs = move_batch_to_device(dict(inputs), device, float_dtype=float_dtype)
+    prompt_len = int(inputs["input_ids"].shape[1])
+
+    gen_kwargs: dict[str, Any] = {
+        "max_new_tokens": max_new_tokens,
+        "do_sample": False,
+        "no_repeat_ngram_size": 3,
+    }
+    if processor.tokenizer.pad_token_id is not None:
+        gen_kwargs["pad_token_id"] = processor.tokenizer.pad_token_id
+    if processor.tokenizer.eos_token_id is not None:
+        gen_kwargs["eos_token_id"] = processor.tokenizer.eos_token_id
+
+    gen_ids = model.generate(**inputs, **gen_kwargs)
+    new_tokens = gen_ids[0, prompt_len:]
+    pred_text = processor.tokenizer.decode(new_tokens, skip_special_tokens=True).strip()
+
+    return pred_text
+
+
+@torch.no_grad()
 def evaluate_samples(
     model: SwitchHyperUltravoxWrapper,
     processor: Any,
@@ -143,8 +183,6 @@ def evaluate_samples(
     float_dtype: Optional[torch.dtype] = None,
 ) -> tuple[dict[str, float], list[dict[str, Any]], Optional[np.ndarray]]:
     """Run greedy decoding on Hinglish evaluation samples and compute metrics."""
-    model.eval()
-    collator = HinglishCollator(processor)
     preds: list[str] = []
     refs: list[str] = []
     tasks: list[str] = []
@@ -152,30 +190,7 @@ def evaluate_samples(
     example_alpha: Optional[np.ndarray] = None
 
     for idx, sample in enumerate(samples):
-        prompt_text, _ = collator._format_chat(sample.prompt, target=None)
-        inputs = processor(
-            text=[prompt_text],
-            audio=[sample.audio],
-            sampling_rate=16000,
-            return_tensors="pt",
-        )
-        inputs = move_batch_to_device(dict(inputs), device, float_dtype=float_dtype)
-        prompt_len = int(inputs["input_ids"].shape[1])
-
-        gen_kwargs: dict[str, Any] = {
-            "max_new_tokens": max_new_tokens,
-            "do_sample": False,
-            "no_repeat_ngram_size": 3,
-        }
-        if processor.tokenizer.pad_token_id is not None:
-            gen_kwargs["pad_token_id"] = processor.tokenizer.pad_token_id
-        if processor.tokenizer.eos_token_id is not None:
-            gen_kwargs["eos_token_id"] = processor.tokenizer.eos_token_id
-
-        gen_ids = model.generate(**inputs, **gen_kwargs)
-        new_tokens = gen_ids[0, prompt_len:]
-        pred_text = processor.tokenizer.decode(new_tokens, skip_special_tokens=True).strip()
-
+        pred_text = transcribe(model, processor, sample.audio, sample.prompt, device, max_new_tokens, float_dtype)
         if idx == 0 and model._last_audio_alpha is not None:
             example_alpha = model._last_audio_alpha[0].detach().float().cpu().numpy()
 

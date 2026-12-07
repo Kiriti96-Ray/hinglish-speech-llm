@@ -1,0 +1,32 @@
+[
+  {
+    "file": "tutorial-610773_nImMxiSAAmCMR3yi_0082.wav",
+    "id": "610773_nImMxiSAAmCMR3yi_0082",
+    "domain": "tutorial",
+    "reference": "* भारत सरकार के एमएचआरडी के आईसीटी के माध्यम से राष्ट्रीय साक्षरता mission द्वारा समर्थित है",
+    "speaker": "610773",
+    "row_index": 2103,
+    "seconds": 8.55,
+    "sha256": "c163ed0158f18d02037e29fdf18fe123d41372174a856dd0f40b2f0e51ea10b0"
+  },
+  {
+    "file": "tutorial-478254_aVTioioyNUVPGF4t_0070.wav",
+    "id": "478254_aVTioioyNUVPGF4t_0070",
+    "domain": "tutorial",
+    "reference": "वैकल्पिक रूप से आप command prompt प्रयोग करके jchempaint खोल सकते हैं",
+    "speaker": "478254",
+    "row_index": 1531,
+    "seconds": 6.55,
+    "sha256": "51b61e22bcd6d9cd745a13121e6a0f427a0858b5e6e86c5333099c888f1e621d"
+  },
+  {
+    "file": "tutorial-388577_LPGZ2Jo8uBX4sx76_0030.wav",
+    "id": "388577_LPGZ2Jo8uBX4sx76_0030",
+    "domain": "tutorial",
+    "reference": "यही कारण है कि यह टैब 2 numbered है",
+    "speaker": "388577",
+    "row_index": 1151,
+    "seconds": 4.55,
+    "sha256": "366c7596c2c611b20e15da568d887e9c9b0d4f9d11aac7a4409882f5ab9fb55f"
+  }
+]

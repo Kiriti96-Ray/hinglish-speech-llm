@@ -1,0 +1,2090 @@
+{
+  "hardware": "Apple M5 Max, PyTorch MPS",
+  "references": "Existing corpus transcripts",
+  "models": {
+    "switchhyper": "Kiriti-Ray/switchhyper-hinglish@578f167b62f20c34bd63e7b69f48b3c8cd76001a",
+    "whisper": "openai/whisper-large-v3-turbo@41f01f3fe87f28c78e2fbf8b568835947dd65ed9"
+  },
+  "bases": {
+    "openai/whisper-small": "973afd24965f72e36ca33b3055d56a652f456b4d",
+    "Qwen/Qwen2.5-1.5B-Instruct": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "metrics": {
+    "switchhyper": {
+      "all": {
+        "wer": 0.5375415282392026,
+        "cer": 0.41459627329192544,
+        "switch_boundary_acc": 0.5841121495327103,
+        "english_term_recall": 0.547911547911548,
+        "num_samples": 112.0,
+        "median_seconds": 1.822625354048796,
+        "real_time_factor": 0.30810331174951305
+      },
+      "conversation": {
+        "wer": 0.8021978021978022,
+        "cer": 0.6423948220064725,
+        "switch_boundary_acc": 0.22448979591836735,
+        "english_term_recall": 0.13333333333333333,
+        "num_samples": 12.0,
+        "median_seconds": 3.6672126869671047,
+        "real_time_factor": 0.4497368054844072
+      },
+      "tutorial": {
+        "wer": 0.4788961038961039,
+        "cer": 0.37122612446087494,
+        "switch_boundary_acc": 0.6488970588235294,
+        "english_term_recall": 0.6195965417867435,
+        "num_samples": 100.0,
+        "median_seconds": 1.7551451459294185,
+        "real_time_factor": 0.28805563846957005
+      }
+    },
+    "whisper": {
+      "all": {
+        "wer": 0.6385382059800665,
+        "cer": 0.5111283643892339,
+        "switch_boundary_acc": 0.4766355140186916,
+        "english_term_recall": 0.257985257985258,
+        "num_samples": 112.0,
+        "median_seconds": 0.31160918751265854,
+        "real_time_factor": 0.04653887171574513
+      },
+      "conversation": {
+        "wer": 0.575091575091575,
+        "cer": 0.48624595469255666,
+        "switch_boundary_acc": 0.336734693877551,
+        "english_term_recall": 0.016666666666666666,
+        "num_samples": 12.0,
+        "median_seconds": 0.4046541041461751,
+        "real_time_factor": 0.04855452044232146
+      },
+      "tutorial": {
+        "wer": 0.6525974025974026,
+        "cer": 0.5158656808379544,
+        "switch_boundary_acc": 0.5018382352941176,
+        "english_term_recall": 0.29971181556195964,
+        "num_samples": 100.0,
+        "median_seconds": 0.29806068737525493,
+        "real_time_factor": 0.04625356443388727
+      }
+    }
+  },
+  "samples": [
+    {
+      "file": "tutorial-610773_nImMxiSAAmCMR3yi_0082.wav",
+      "id": "610773_nImMxiSAAmCMR3yi_0082",
+      "domain": "tutorial",
+      "reference": "* भारत सरकार के एमएचआरडी के आईसीटी के माध्यम से राष्ट्रीय साक्षरता mission द्वारा समर्थित है",
+      "speaker": "610773",
+      "row_index": 2103,
+      "seconds": 8.55,
+      "sha256": "c163ed0158f18d02037e29fdf18fe123d41372174a856dd0f40b2f0e51ea10b0",
+      "switchhyper": {
+        "transcript": "भारत सरकार के mrd के itc के माध्यम से राष्ट्रीय साक्षरता mission द्वारा समर्थित है",
+        "seconds": 3.2183991661295295
+      },
+      "whisper": {
+        "transcript": "भर्द सरकार के MHRD के ICT के माध्यम से राष्ट्रिय साक्षरता मिशन द्वारा समर्थित है। इस मिशन पर अधिक ज",
+        "seconds": 1.2588682919740677
+      }
+    },
+    {
+      "file": "tutorial-478254_aVTioioyNUVPGF4t_0070.wav",
+      "id": "478254_aVTioioyNUVPGF4t_0070",
+      "domain": "tutorial",
+      "reference": "वैकल्पिक रूप से आप command prompt प्रयोग करके jchempaint खोल सकते हैं",
+      "speaker": "478254",
+      "row_index": 1531,
+      "seconds": 6.55,
+      "sha256": "51b61e22bcd6d9cd745a13121e6a0f427a0858b5e6e86c5333099c888f1e621d",
+      "switchhyper": {
+        "transcript": "वैकल्पिक रूप से आप command prompt प्रयोग करके जेम्बेन प्रोटीन खोल सकते हैं",
+        "seconds": 2.560605291975662
+      },
+      "whisper": {
+        "transcript": "वेकल्पिक रूप से आप कमंड प्रॉम्ट प्रियूग करके जे कैम्पेंट खोल सकते हैं कमंड",
+        "seconds": 0.349981291918084
+      }
+    },
+    {
+      "file": "tutorial-388577_LPGZ2Jo8uBX4sx76_0030.wav",
+      "id": "388577_LPGZ2Jo8uBX4sx76_0030",
+      "domain": "tutorial",
+      "reference": "यही कारण है कि यह टैब 2 numbered है",
+      "speaker": "388577",
+      "row_index": 1151,
+      "seconds": 4.55,
+      "sha256": "366c7596c2c611b20e15da568d887e9c9b0d4f9d11aac7a4409882f5ab9fb55f",
+      "switchhyper": {
+        "transcript": "यह टैब two number है",
+        "seconds": 0.6346809591632336
+      },
+      "whisper": {
+        "transcript": "रहा है कि ये टैब दो नंबर है इसी तरहें",
+        "seconds": 0.21447979216463864
+      }
+    },
+    {
+      "file": "tutorial-957491_4xyIm2P6Xzlin341_0102.wav",
+      "id": "957491_4xyIm2P6Xzlin341_0102",
+      "domain": "tutorial",
+      "reference": "एक मैसेज लिखें और उसे stusertwo@ yahooin अकाऊंट पर भेजें",
+      "speaker": "957491",
+      "row_index": 3067,
+      "seconds": 8.55,
+      "sha256": "928c400dcd9b487f2ac7ee4f205d581a757e7aeb1e69539eddd0077541d73e3f",
+      "switchhyper": {
+        "transcript": "एक message लिखें और उसे stuid2@yahoodinaccount पर भेजें",
+        "seconds": 1.522729042218998
+      },
+      "whisper": {
+        "transcript": "एक मैसेज लिखें और उसे stutertoo at yahoo.in अकाउंट पर भेजें",
+        "seconds": 0.24951704102568328
+      }
+    },
+    {
+      "file": "tutorial-656852_dNHXkqqVPqWYhzis_0073.wav",
+      "id": "656852_dNHXkqqVPqWYhzis_0073",
+      "domain": "tutorial",
+      "reference": "file को सेव करने के लिए save as option का उपयोग करें और file को invitation1 txt नाम दें",
+      "speaker": "656852",
+      "row_index": 2481,
+      "seconds": 8.55,
+      "sha256": "0228ed7bcfed8e1714b394db18e17004cc86030c8dcd3d023286d47aac15a18f",
+      "switchhyper": {
+        "transcript": "save as ऑप्शन का उपयोग करें और file को inversion1txt name दें",
+        "seconds": 1.5701746249105781
+      },
+      "whisper": {
+        "transcript": "सेव करने के लिए सेव एज आप्शन का उप्योग करें और फाइल को इन्विटेशन वन डॉट टी एक्सटी नाम द",
+        "seconds": 0.3708085420075804
+      }
+    },
+    {
+      "file": "tutorial-323507_HgEJsLGKNWSFl8T7_0052.wav",
+      "id": "323507_HgEJsLGKNWSFl8T7_0052",
+      "domain": "tutorial",
+      "reference": "अब mothers  शब्द के आगे cursor रखें और mouse पर right click करें",
+      "speaker": "323507",
+      "row_index": 921,
+      "seconds": 5.55,
+      "sha256": "8387253111f85bdd40a1ed1332d9503acb3649cff6d225620785f68ecfc8dc81",
+      "switchhyper": {
+        "transcript": "अब mouse पर right click करें और शिखा के आगे कैसे करना है",
+        "seconds": 1.7586647500284016
+      },
+      "whisper": {
+        "transcript": "शब्द के आगे करसा रखें, और माउस पर राइट लिक करें,",
+        "seconds": 0.2548193328548223
+      }
+    },
+    {
+      "file": "tutorial-318923_NhV290ew2hDJfVqc_0022.wav",
+      "id": "318923_NhV290ew2hDJfVqc_0022",
+      "domain": "tutorial",
+      "reference": "क्या आप यहाँ स्वत: ही आये if statement की संरचना देख सकते हैं",
+      "speaker": "318923",
+      "row_index": 768,
+      "seconds": 6.55,
+      "sha256": "f4e75d4e0030497a6a26ee864f261b0102366fbb23d8145149f590267c242fad",
+      "switchhyper": {
+        "transcript": "इस स्टेटमेंट की संरचना देख सकते हैं",
+        "seconds": 1.444025499979034
+      },
+      "whisper": {
+        "transcript": "होता ही आए इप स्टेट्मेंट की संद्रचना देख सकते हैं ध्यान दें करसर",
+        "seconds": 0.29398370790295303
+      }
+    },
+    {
+      "file": "tutorial-408467_5baFeyjOxK8JQnNG_0052.wav",
+      "id": "408467_5baFeyjOxK8JQnNG_0052",
+      "domain": "tutorial",
+      "reference": "अब एक उदाहरण देखते हैं मैं वो समान code फाइल edit करुँगी",
+      "speaker": "408467",
+      "row_index": 1287,
+      "seconds": 6.55,
+      "sha256": "f1c40b1a9bcd3f0f7ea894c0ca4a00b31c9bf0463a9f61ed9efb0ca498f1d9e5",
+      "switchhyper": {
+        "transcript": "अब उदाहरण देखते हैं मैयों समान कोड file edit करुँगी",
+        "seconds": 1.8906470409128815
+      },
+      "whisper": {
+        "transcript": "अभी कुधारण देखते हैं मैं वो समान कोड फाइल एडिट करूंगी।",
+        "seconds": 0.2887076670303941
+      }
+    },
+    {
+      "file": "tutorial-598753_406yMKxIdSDHRf8H_0043.wav",
+      "id": "598753_406yMKxIdSDHRf8H_0043",
+      "domain": "tutorial",
+      "reference": "add सीखते हैं कि इस प्रस्तुति में अन्य डिजाइन एलिमेन्ट्स कैसे जोड़ें",
+      "speaker": "598753",
+      "row_index": 1950,
+      "seconds": 5.55,
+      "sha256": "2f47c153754039eb6180a1bd191f956937b4b2dc6efd7a7c6193f71e9a06ecdd",
+      "switchhyper": {
+        "transcript": "इस प्रकार में अन्य display elements कैसे जोड़ें",
+        "seconds": 1.41576808411628
+      },
+      "whisper": {
+        "transcript": "इस प्रस्तुती में अन्य डिजाइन एलिमेंट्स कैसे जोड़ें उधार्ण तरूब",
+        "seconds": 0.3128711669705808
+      }
+    },
+    {
+      "file": "tutorial-847066_Bmcrju1ByfdrXE9P_0020.wav",
+      "id": "847066_Bmcrju1ByfdrXE9P_0020",
+      "domain": "tutorial",
+      "reference": "slide show dialog box प्रदर्शित होता है",
+      "speaker": "847066",
+      "row_index": 2730,
+      "seconds": 3.55,
+      "sha256": "e11f76cdae6c73d5a505268e49ea31d3bfe1bd1271424ab67c77f88bae827ebc",
+      "switchhyper": {
+        "transcript": "slide show dialog box प्रदर्शित होता है",
+        "seconds": 0.9832734579686075
+      },
+      "whisper": {
+        "transcript": "स्लाइड शो डालोग बॉक्स पदर्शित होता है",
+        "seconds": 0.22030445793643594
+      }
+    },
+    {
+      "file": "tutorial-453832_n3lwFhZkSdbJkOa0_0086.wav",
+      "id": "453832_n3lwFhZkSdbJkOa0_0086",
+      "domain": "tutorial",
+      "reference": "dialog box जो प्रदर्शित होता है उसमें replace टैब पर click करें",
+      "speaker": "453832",
+      "row_index": 1433,
+      "seconds": 5.55,
+      "sha256": "cd17ae890022cbb2033e7e5477f410ef2e866b345f6b8eb3bc42ef3301245e33",
+      "switchhyper": {
+        "transcript": "dialog box जो प्रदर्शित है उसमें replace tab पर click करें",
+        "seconds": 1.460031749913469
+      },
+      "whisper": {
+        "transcript": "पर क्लिक करें. डालॉक बॉक्स जो प्रदर्शित होता है उसमें रिप्लेस टैब पर क्लिक करें.",
+        "seconds": 0.3301330420654267
+      }
+    },
+    {
+      "file": "tutorial-656144_VU6OA7HUqTpQNtm2_0061.wav",
+      "id": "656144_VU6OA7HUqTpQNtm2_0061",
+      "domain": "tutorial",
+      "reference": "अब हम molecular properties विकल्प पर जाते हैं",
+      "speaker": "656144",
+      "row_index": 2327,
+      "seconds": 4.55,
+      "sha256": "b581e87078dd32b007e2d031ce4036b2864c097eb1b47802b4b0989222966642",
+      "switchhyper": {
+        "transcript": "अब हम molecular properties विकल्प पर जाते हैं",
+        "seconds": 1.1443199580535293
+      },
+      "whisper": {
+        "transcript": "अब हम molecular properties विकल पर जाते हैं",
+        "seconds": 0.17237904202193022
+      }
+    },
+    {
+      "file": "tutorial-137494_fpL6MBSZsci9dyAn_0101.wav",
+      "id": "137494_fpL6MBSZsci9dyAn_0101",
+      "domain": "tutorial",
+      "reference": "अब याहू अकाऊंट पर संलग्नattachment के रूप में विडियो भेजें",
+      "speaker": "137494",
+      "row_index": 458,
+      "seconds": 5.55,
+      "sha256": "797b5f8620b07a3d50d8a85fa77082acdfa36523e57203b6165a837b8f4f16b2",
+      "switchhyper": {
+        "transcript": "अब यह है application पर संलग्न के रूप में video भी जाएँ",
+        "seconds": 1.7157610410358757
+      },
+      "whisper": {
+        "transcript": "अब याहू अकॉण्ट पर संगलगन के रूप में वीडियो भेजें",
+        "seconds": 0.26585245807655156
+      }
+    },
+    {
+      "file": "tutorial-521245_Psh5UDSFbhWLZ3gk_0101.wav",
+      "id": "521245_Psh5UDSFbhWLZ3gk_0101",
+      "domain": "tutorial",
+      "reference": "account settings डायलॉग बॉक्स प्रदर्शित होता है",
+      "speaker": "521245",
+      "row_index": 1826,
+      "seconds": 3.55,
+      "sha256": "00c13bee0402d5457c9721ebf52e34e75c61a180430e20dd4ec82d16569c60bd",
+      "switchhyper": {
+        "transcript": "account settings dialog box प्रदर्शित होता है",
+        "seconds": 0.9397398750297725
+      },
+      "whisper": {
+        "transcript": "Account Settings Dialog Box प्रशित होता है।",
+        "seconds": 0.16643416695296764
+      }
+    },
+    {
+      "file": "tutorial-918821_jFTbEEy3BCO5axj5_0031.wav",
+      "id": "918821_jFTbEEy3BCO5axj5_0031",
+      "domain": "tutorial",
+      "reference": "set सेट बटन को चुनते है",
+      "speaker": "918821",
+      "row_index": 2843,
+      "seconds": 3.55,
+      "sha256": "8cd58b39542674375b5a836d8b6d75db8c81c685c71ed5fac94b2990ccd361d2",
+      "switchhyper": {
+        "transcript": "अब x scale शून्य दिखाई प्रतीयता है",
+        "seconds": 1.2809526668861508
+      },
+      "whisper": {
+        "transcript": "आप X size 16 दिखाई पड़ती है।",
+        "seconds": 0.18373412499204278
+      }
+    },
+    {
+      "file": "tutorial-508088_RRrEfkw4Rh5TdJkS_0006.wav",
+      "id": "508088_RRrEfkw4Rh5TdJkS_0006",
+      "domain": "tutorial",
+      "reference": "यहाँ writer में मूलतः दो व्यापक उपयोगित view options हैं",
+      "speaker": "508088",
+      "row_index": 1628,
+      "seconds": 5.55,
+      "sha256": "1a09b64b03b8873d9304404b3628235d2e08e51e9e97c94a1a704cfd92edaa86",
+      "switchhyper": {
+        "transcript": "यह writer में उपलब्ध दो वापसकर्ता उপयोगित view options हैं",
+        "seconds": 1.8351529580540955
+      },
+      "whisper": {
+        "transcript": "यहां राइटर में मूलत हर दो व्यापक उप्योगित व्यू आप्शन्स हैं यह है प्रिंट लेंग",
+        "seconds": 0.35608766693621874
+      }
+    },
+    {
+      "file": "tutorial-146881_TkzR0GrQyK0vSTuj_0013.wav",
+      "id": "146881_TkzR0GrQyK0vSTuj_0013",
+      "domain": "tutorial",
+      "reference": "sevenreasonstoadoptfossodt को खोलें",
+      "speaker": "146881",
+      "row_index": 534,
+      "seconds": 7.55,
+      "sha256": "f5191704a481c111bf81cddf2d01ba87d5150f9aa4cb1583e2226d48c6a3616a",
+      "switchhyper": {
+        "transcript": "7 रिस्केंस to edit fosstotort dot ot को खोलें",
+        "seconds": 1.2534109170082957
+      },
+      "whisper": {
+        "transcript": "7 Reasons to Adopt FOSS.ODT को खोले",
+        "seconds": 0.15787491714581847
+      }
+    },
+    {
+      "file": "tutorial-628028_K8YJLqIcMPJ5GftE_0106.wav",
+      "id": "628028_K8YJLqIcMPJ5GftE_0106",
+      "domain": "tutorial",
+      "reference": "which export format फील्ड मेंoutlook csv format चुनें export पर क्लिक करें",
+      "speaker": "628028",
+      "row_index": 2213,
+      "seconds": 8.55,
+      "sha256": "e8452a84fca9b553abe56cf550c9113784d7494497d70f53b3256c0c703cc4d6",
+      "switchhyper": {
+        "transcript": "view output csv format फॉल्क्स में output csv formats चुनें और export पर क्लिक करें",
+        "seconds": 1.8512644169386476
+      },
+      "whisper": {
+        "transcript": "विच एक्सपोर्ट फॉर्मेट फील्ड में आउटलुक CSV फॉर्मेट चुने एक्सपोर्ट पर क्लिक करें ओपिनिं",
+        "seconds": 0.3877268750220537
+      }
+    },
+    {
+      "file": "tutorial-921151_kvxzesc5pGxL6dnk_0064.wav",
+      "id": "921151_kvxzesc5pGxL6dnk_0064",
+      "domain": "tutorial",
+      "reference": "पहले text की line को चुनें जिसका आप case बदलना चाहते हैं",
+      "speaker": "921151",
+      "row_index": 2924,
+      "seconds": 6.55,
+      "sha256": "d672cfd876cd98d8bfdb297e365bc02b113e17f82a4f24f5f9927b834cfe6847",
+      "switchhyper": {
+        "transcript": "text की line को चुनें जिसका आप केस बदलना चाहते हैं",
+        "seconds": 1.8592460840009153
+      },
+      "whisper": {
+        "transcript": "टेक्स्ट की लाइन को चुने जिसका आप केस बदलना चाहते हैं. यहां मैं पूरे डॉकुमेंट",
+        "seconds": 0.35496966703794897
+      }
+    },
+    {
+      "file": "tutorial-270589_FV8hkymGWcy53lrf_0068.wav",
+      "id": "270589_FV8hkymGWcy53lrf_0068",
+      "domain": "tutorial",
+      "reference": "इस mission पर अधिक जानकारी के लिए उपलब्ध लिंक पर संपर्क करें",
+      "speaker": "270589",
+      "row_index": 743,
+      "seconds": 11.55,
+      "sha256": "46bd7af7828bc8d11d6cc0f61a43ea677c540537fb6c233caa7024f796089325",
+      "switchhyper": {
+        "transcript": "इस mission पर अधिक जानकारी के लिए उपलब्ध link पर सम्प्रेषण करें",
+        "seconds": 2.1449163330253214
+      },
+      "whisper": {
+        "transcript": "इस मिशन पर अधिक जानकारी के लिए उपलब लिंक पर समपर्क करें spoken-tutorial.org.nmict-intro या स्क्रिप्ट देए",
+        "seconds": 0.3717282919678837
+      }
+    },
+    {
+      "file": "tutorial-834022_lHGLSlYIb1clRBRF_0066.wav",
+      "id": "834022_lHGLSlYIb1clRBRF_0066",
+      "domain": "tutorial",
+      "reference": "tab libreoffice impress टैब चुनें",
+      "speaker": "834022",
+      "row_index": 2685,
+      "seconds": 5.55,
+      "sha256": "08e807183fac8196771bcf3bc14829c8bab678b5f18109c177fb2873e7e18e4b",
+      "switchhyper": {
+        "transcript": "अब लिबर ऑफिस इमप्रेस टैब चुनें",
+        "seconds": 1.619742666138336
+      },
+      "whisper": {
+        "transcript": "अब लिबर आफिस इंप्रेस टैब चुनें",
+        "seconds": 0.21157791605219245
+      }
+    },
+    {
+      "file": "tutorial-347099_K5BlLYB9ynemLTVa_0013.wav",
+      "id": "347099_K5BlLYB9ynemLTVa_0013",
+      "domain": "tutorial",
+      "reference": "चलिए tab libreoffice impress टैब पर click करते हैं",
+      "speaker": "347099",
+      "row_index": 999,
+      "seconds": 4.55,
+      "sha256": "bd8e35783dac6640cf2a821cf93a810e148baecef9ff17b7f1b09626cc160aa3",
+      "switchhyper": {
+        "transcript": "चलिए अब libreoffice impres tab पर click करते हैं",
+        "seconds": 1.2982187080197036
+      },
+      "whisper": {
+        "transcript": "चलिए अब लिवर आफिस इंप्रेस टैब पर क्लिक करते हैं.",
+        "seconds": 0.26546608307398856
+      }
+    },
+    {
+      "file": "tutorial-360746_4oLp3bc9OSJbDrwM_0054.wav",
+      "id": "360746_4oLp3bc9OSJbDrwM_0054",
+      "domain": "tutorial",
+      "reference": "जैसे name address salary",
+      "speaker": "360746",
+      "row_index": 1109,
+      "seconds": 4.55,
+      "sha256": "806b7c0c2c6bcd643c8b5a5a4d73d4595bae4910bdd41bc286884a65958cb7e2",
+      "switchhyper": {
+        "transcript": "जैसे name address cell",
+        "seconds": 0.4512024170253426
+      },
+      "whisper": {
+        "transcript": "जैसे नेम, एड्रेस, सेलरी.",
+        "seconds": 0.18726854189299047
+      }
+    },
+    {
+      "file": "tutorial-133511_swLUjPHatcTk0wf8_0051.wav",
+      "id": "133511_swLUjPHatcTk0wf8_0051",
+      "domain": "tutorial",
+      "reference": "undefined control sequence \\dfrac  अपरिभाषित नियंत्रण अनुक्रम  \\ डीफ्रेक यह ऐरर मेसेज मिलता है",
+      "speaker": "133511",
+      "row_index": 327,
+      "seconds": 5.55,
+      "sha256": "43789c2f9a1759edc0449048e095651ab8c9ac26275f8ca559e9d75133de62fd",
+      "switchhyper": {
+        "transcript": "इसका अर्थ है कि dfract यह error message मिलता हूँ",
+        "seconds": 1.5097628328949213
+      },
+      "whisper": {
+        "transcript": "इस दिवाइंड कंट्रूल सीक्वेंच डी फ्रैक यह एरर मेसेज मिलता है",
+        "seconds": 0.29535716702230275
+      }
+    },
+    {
+      "file": "tutorial-161768_ZQC2TFqLsvNDq9bP_0035.wav",
+      "id": "161768_ZQC2TFqLsvNDq9bP_0035",
+      "domain": "tutorial",
+      "reference": "यह slide ट्रैंजिशन बनाने के लिए step है",
+      "speaker": "161768",
+      "row_index": 624,
+      "seconds": 3.55,
+      "sha256": "8437c20ceaa688d0f51217355dcb53a732c39c8fc01bca6defceb28f7445dabe",
+      "switchhyper": {
+        "transcript": "यह slide ट्रांजेशन बनाने के स्टैक है",
+        "seconds": 1.3709889161400497
+      },
+      "whisper": {
+        "transcript": "यह स्लाइट ट्रांजिशन बनाने के लिए स्टेप है।",
+        "seconds": 0.25508416607044637
+      }
+    },
+    {
+      "file": "tutorial-791308_kGQKLyQ1HtnUNL1d_0036.wav",
+      "id": "791308_kGQKLyQ1HtnUNL1d_0036",
+      "domain": "tutorial",
+      "reference": "अगली चीज़ other preferences टैब के बारे में हैं",
+      "speaker": "791308",
+      "row_index": 2527,
+      "seconds": 4.55,
+      "sha256": "59027cc83dfca23d45cb6f7726f3f5cc3683bb0e7ee99253ab7dffbdfc456d0e",
+      "switchhyper": {
+        "transcript": "अगली छातियाँ add preferences tab के बारे में हैं",
+        "seconds": 1.411899209022522
+      },
+      "whisper": {
+        "transcript": "अगली चीज Other Preferences टैप के बारे में है",
+        "seconds": 0.20534262503497303
+      }
+    },
+    {
+      "file": "tutorial-610773_nImMxiSAAmCMR3yi_0039.wav",
+      "id": "610773_nImMxiSAAmCMR3yi_0039",
+      "domain": "tutorial",
+      "reference": "उदाहरणस्वरूप हम text के भाग को चुनते हैं जिसमें हम पृष्ठभूमी रंग background color लागू करना चाहते हैं",
+      "speaker": "610773",
+      "row_index": 2060,
+      "seconds": 6.55,
+      "sha256": "131bc759c0d27f73c3e90998cb4f3660bcb68120f84f90ea6b5d3b33321f59ee",
+      "switchhyper": {
+        "transcript": "उत्तर सूची हम text के भाग चुकते हैं जिसमें हम प्रस्थूप मौलियों रंग लगाना चाहते थे",
+        "seconds": 3.348047874867916
+      },
+      "whisper": {
+        "transcript": "उधान सरूप हम टेक्स्ट के भाग को चुनते हैं जिसमें हम प्रष्ट फूमी रंग लागू करना चाहते हैं",
+        "seconds": 0.3961249999701977
+      }
+    },
+    {
+      "file": "tutorial-478254_aVTioioyNUVPGF4t_0102.wav",
+      "id": "478254_aVTioioyNUVPGF4t_0102",
+      "domain": "tutorial",
+      "reference": "अब jchempaint preferences window पर",
+      "speaker": "478254",
+      "row_index": 1563,
+      "seconds": 4.55,
+      "sha256": "8bd857195dc1f2b950611dd12a955dec5129a1514ef54c21b4d953ac23dbb26c",
+      "switchhyper": {
+        "transcript": "अब जगाने प्रीफ़्रेशन्स स्पैडोपर्ट पर drawअच्छा",
+        "seconds": 1.8982344169635326
+      },
+      "whisper": {
+        "transcript": "आप जे कैम्पेंड ब्रिफरेंसिस पुंडो पर ड्रोव अच्छा",
+        "seconds": 0.27239004196599126
+      }
+    },
+    {
+      "file": "tutorial-388577_LPGZ2Jo8uBX4sx76_0075.wav",
+      "id": "388577_LPGZ2Jo8uBX4sx76_0075",
+      "domain": "tutorial",
+      "reference": "लेकिन cursor का पता करने के लिए आसान हो जायेगा यदि line number टैक्स्ट के साथ प्रदर्शित हो",
+      "speaker": "388577",
+      "row_index": 1196,
+      "seconds": 7.55,
+      "sha256": "6f31e46f8164d85f15b0bef31302a3f5d1b85e072b475e30c66aece012fbd16b",
+      "switchhyper": {
+        "transcript": "यदि line number text के साथ प्रदर्शित हो तो आसान होगा",
+        "seconds": 1.5799461249262094
+      },
+      "whisper": {
+        "transcript": "करसर का पता करने के लिए आसान हो जाएगा यदि लाइन नमबर टेक्स्ट के साथ प्रदर्शित हो कोड के लाइन",
+        "seconds": 0.4136878331191838
+      }
+    },
+    {
+      "file": "tutorial-957491_4xyIm2P6Xzlin341_0074.wav",
+      "id": "957491_4xyIm2P6Xzlin341_0074",
+      "domain": "tutorial",
+      "reference": "आगे continue पर क्लिक करें",
+      "speaker": "957491",
+      "row_index": 3041,
+      "seconds": 4.55,
+      "sha256": "c933d38ed854383611671aaa00d4903b399d8a15863a41709804b923ba6a3a79",
+      "switchhyper": {
+        "transcript": "आगे continue पर click करें",
+        "seconds": 0.5974169590044767
+      },
+      "whisper": {
+        "transcript": "आगे Continue पर क्लिक करें।",
+        "seconds": 0.16729354206472635
+      }
+    },
+    {
+      "file": "tutorial-656852_dNHXkqqVPqWYhzis_0004.wav",
+      "id": "656852_dNHXkqqVPqWYhzis_0004",
+      "domain": "tutorial",
+      "reference": "इस tutorial का अनुसरण करने के लिए आपको किसी भी operating system का कार्यत्मक ज्ञान होना चाहिए",
+      "speaker": "656852",
+      "row_index": 2412,
+      "seconds": 6.55,
+      "sha256": "412e12121a2ca897e106ae01b3657bfe32df4f7fc242c2f2e4a1c0a27537111a",
+      "switchhyper": {
+        "transcript": "अनुसरण करने के लिए आपको कि सभी operating system का कार्यात्मक ज्ञान होना चाहिए",
+        "seconds": 2.6632644578348845
+      },
+      "whisper": {
+        "transcript": "अनुसरान करने के लिए आपको किसी भी ऑपरेटिंग सिस्टम का काध्यात्म ज्ञान होना चाहिए। पहले हम सीखे",
+        "seconds": 0.4108781670220196
+      }
+    },
+    {
+      "file": "tutorial-323507_HgEJsLGKNWSFl8T7_0108.wav",
+      "id": "323507_HgEJsLGKNWSFl8T7_0108",
+      "domain": "tutorial",
+      "reference": "spoken tutorial project team spoken tutorial का उपयोग करके कार्यशालाएँ भी चलाते हैं",
+      "speaker": "323507",
+      "row_index": 977,
+      "seconds": 6.55,
+      "sha256": "d0eb7818e97c63d3342f557b30cccaf19fe7c0c29069b7cec595b020c8e47913",
+      "switchhyper": {
+        "transcript": "spoken tutorial project team spoken tutorial का उपयोग करके कार्यशालाएं भी चलाते हैं",
+        "seconds": 2.0077280418481678
+      },
+      "whisper": {
+        "transcript": "करके भी देख सकते हैं. Spoken Tutorial Project Team Spoken Tutorial का उप्योग करके कारिशालाएं भी चलाते हैं.",
+        "seconds": 0.343973790993914
+      }
+    },
+    {
+      "file": "tutorial-318923_NhV290ew2hDJfVqc_0115.wav",
+      "id": "318923_NhV290ew2hDJfVqc_0115",
+      "domain": "tutorial",
+      "reference": "tab trigger field में company के रूप में shortcut की प्रविष्ट करें",
+      "speaker": "318923",
+      "row_index": 861,
+      "seconds": 5.55,
+      "sha256": "77b7d8f9be860ea5006781284b89bde97aa9477d780b56c3aea7eb0a006cd751",
+      "switchhyper": {
+        "transcript": "field में company के रूप मेल की प्रविष्ट करें",
+        "seconds": 1.3414106250274926
+      },
+      "whisper": {
+        "transcript": "फील्ड में कंपनी के रूप में शॉर्ट कट की प्रविश्ट करें नया डॉकुमेंट खुल",
+        "seconds": 0.3554690829478204
+      }
+    },
+    {
+      "file": "tutorial-408467_5baFeyjOxK8JQnNG_0039.wav",
+      "id": "408467_5baFeyjOxK8JQnNG_0039",
+      "domain": "tutorial",
+      "reference": "अब error को fix करते हैं अपने program पर वापस आते हैं",
+      "speaker": "408467",
+      "row_index": 1274,
+      "seconds": 5.55,
+      "sha256": "c24b7123db1646bc61e0fe06a4d4434e9f9a2a204e32e165b65fceb9c7de1953",
+      "switchhyper": {
+        "transcript": "अब error को fix करते हैं अपने program पर वापस आते रहें",
+        "seconds": 1.7419306251686066
+      },
+      "whisper": {
+        "transcript": "अब error को fix करते हैं, अपने program पर वापस आते हैं।",
+        "seconds": 0.2228775001130998
+      }
+    },
+    {
+      "file": "tutorial-598753_406yMKxIdSDHRf8H_0003.wav",
+      "id": "598753_406yMKxIdSDHRf8H_0003",
+      "domain": "tutorial",
+      "reference": "background slide पर लागू किये गये सभी रंगों और प्रभावों को उद्घृत करता है जो विषयवस्तु के पीछे मौजूद हैं",
+      "speaker": "598753",
+      "row_index": 1910,
+      "seconds": 8.55,
+      "sha256": "00230b023e784c2b05e0772d0df25190b89e60bc327dd6ad5cff545cb6784b69",
+      "switchhyper": {
+        "transcript": "background slide पर लगाया गये सभी रंगों और प्रभावों को उत्पन्न करता है जो विशेष वस्तुके पेटफ़्ल्ड के पीछे मजबूत हॉट",
+        "seconds": 4.369286791887134
+      },
+      "whisper": {
+        "transcript": "बैक्ग्राउंड, स्लाइड पर लागू किये गए सभी रंगों और प्रभावों को उद्ग्रित करता है, जो विशे",
+        "seconds": 0.377019708044827
+      }
+    },
+    {
+      "file": "tutorial-847066_Bmcrju1ByfdrXE9P_0097.wav",
+      "id": "847066_Bmcrju1ByfdrXE9P_0097",
+      "domain": "tutorial",
+      "reference": "spoken tutorial project team spoken tutorial का उपयोग करके कार्यशालाएँ भी चलाती है उनको प्रमाणपत्र भी देते हैं जो online test pass करते हैं",
+      "speaker": "847066",
+      "row_index": 2807,
+      "seconds": 9.55,
+      "sha256": "316867a627714f82fac2dc28a8b601d3f33f737e19eaec233da116ff74c2e65f",
+      "switchhyper": {
+        "transcript": "इसका उपयोग करके कार्यशालाएं भी चलाती हैं उनको प्रमाणपत्र भिन्न बनाते हूँ जो online test pass करते हुए हृदय में आती हो",
+        "seconds": 4.461819374933839
+      },
+      "whisper": {
+        "transcript": "टिटिटियल प्रोजेक्ट टीम इस पोकें टिटिटियल का उप्योग करके कारेशालाएं भी चलाती हैं उनको प्रम",
+        "seconds": 0.45901845791377127
+      }
+    },
+    {
+      "file": "tutorial-453832_n3lwFhZkSdbJkOa0_0005.wav",
+      "id": "453832_n3lwFhZkSdbJkOa0_0005",
+      "domain": "tutorial",
+      "reference": "चलिए अब राइटर में find and replace बटन के बारे में जानकर शुरू करते हैं",
+      "speaker": "453832",
+      "row_index": 1352,
+      "seconds": 5.55,
+      "sha256": "71c6d6168368be7f9a4e1d76422909a9c1927a285ac3df3f4dfa844bb7a49fc0",
+      "switchhyper": {
+        "transcript": "चलिए अब writer में find replace button के बारे मेल ज़रुरत शुरू करते हैं",
+        "seconds": 2.2195912920869887
+      },
+      "whisper": {
+        "transcript": "चलिए अब राइटर में Find and Replyst बटन के बारे में जानकर शुरू करते हैं।",
+        "seconds": 0.3078873751219362
+      }
+    },
+    {
+      "file": "tutorial-656144_VU6OA7HUqTpQNtm2_0033.wav",
+      "id": "656144_VU6OA7HUqTpQNtm2_0033",
+      "domain": "tutorial",
+      "reference": "enter element text box खुलता है",
+      "speaker": "656144",
+      "row_index": 2299,
+      "seconds": 3.55,
+      "sha256": "3eaace738a7e4ad4f355dc806713490b0ad08df71f4a9fc15b839cc34fe2992d",
+      "switchhyper": {
+        "transcript": "enter the element text box खुलता है",
+        "seconds": 0.7410289999097586
+      },
+      "whisper": {
+        "transcript": "Enter Element Text Box खुलता है, हां,",
+        "seconds": 0.18360620806925
+      }
+    },
+    {
+      "file": "tutorial-137494_fpL6MBSZsci9dyAn_0120.wav",
+      "id": "137494_fpL6MBSZsci9dyAn_0120",
+      "domain": "tutorial",
+      "reference": "बायें पैनल में stuserone जीमेल अकाऊंट पर क्लिक करें copies  और folders  पर क्लिक करें",
+      "speaker": "137494",
+      "row_index": 477,
+      "seconds": 8.55,
+      "sha256": "e303ad5362a294f0d58730c65b257c493cfe9be11dd33d4f7de7e6d64ba202d6",
+      "switchhyper": {
+        "transcript": "यह panel में stt दर्न gml command पर क्लिक करें copies and folders पर click करे",
+        "seconds": 1.7997432078700513
+      },
+      "whisper": {
+        "transcript": "पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर पर",
+        "seconds": 0.4259907500818372
+      }
+    },
+    {
+      "file": "tutorial-521245_Psh5UDSFbhWLZ3gk_0079.wav",
+      "id": "521245_Psh5UDSFbhWLZ3gk_0079",
+      "domain": "tutorial",
+      "reference": "सर्वर नेम smtp चुनें और server hostname के लिए smtpmailyahoocom प्रविष्ट करें",
+      "speaker": "521245",
+      "row_index": 1804,
+      "seconds": 10.55,
+      "sha256": "840db550fe2457d14de4bafead627f212c45d3ed6f2e0296940ce7ec752270b6",
+      "switchhyper": {
+        "transcript": "यहाँ सर्वनाम sms123 चुनें और server host name के लिए smtp dot mail dot com प्रविष्ट करें",
+        "seconds": 2.568539666943252
+      },
+      "whisper": {
+        "transcript": "वोइंग फील्ड में, सर्वर नेम SMTP चुनें और सर्वर होस्ट नेम के लिए SMTP.Mail.Yahoo.com प्रवेश्ट",
+        "seconds": 0.3824335001409054
+      }
+    },
+    {
+      "file": "tutorial-918821_jFTbEEy3BCO5axj5_0028.wav",
+      "id": "918821_jFTbEEy3BCO5axj5_0028",
+      "domain": "tutorial",
+      "reference": "बाएं ओर के पैनल से टेक्स्ट बॉक्स पर क्लिक करते है जोकि t द्वारा बताया गया है",
+      "speaker": "918821",
+      "row_index": 2840,
+      "seconds": 3.55,
+      "sha256": "664eebea64c5d7a81c94532f77e781b85b8e38542b542c103527b1aeb2ebaa09",
+      "switchhyper": {
+        "transcript": "अब अपने टैब को चुनते हैं",
+        "seconds": 1.2530686249956489
+      },
+      "whisper": {
+        "transcript": "चुनते हैं एटरिटेट",
+        "seconds": 0.17259175004437566
+      }
+    },
+    {
+      "file": "tutorial-508088_RRrEfkw4Rh5TdJkS_0019.wav",
+      "id": "508088_RRrEfkw4Rh5TdJkS_0019",
+      "domain": "tutorial",
+      "reference": "आगे बढ़ने से पहले अपने document में एक पेज जोड़ते हैं क्लिक करें insert>> manual break और page break option चुने",
+      "speaker": "508088",
+      "row_index": 1641,
+      "seconds": 11.55,
+      "sha256": "294419d62330c945e962ddbe5ac6bdb6abf7f441a432facb01912947165049a7",
+      "switchhyper": {
+        "transcript": "आगे बढ़ने से पहले अपना document में एक पेज रोड़ करते हैं click करें insert menu break और page break option चुनें",
+        "seconds": 3.3322375840507448
+      },
+      "whisper": {
+        "transcript": "करें आगे बढ़ने से पहले अपने डॉक्यूमें एक पेज जोडते हैं क्लिक करें इंसर्ट मैन्यूल ब्रेक और प",
+        "seconds": 0.3971628751605749
+      }
+    },
+    {
+      "file": "tutorial-146881_TkzR0GrQyK0vSTuj_0066.wav",
+      "id": "146881_TkzR0GrQyK0vSTuj_0066",
+      "domain": "tutorial",
+      "reference": "इस पर अधिक जानकारी निम्न लिंक पर उपलब्ध है spoken hyphen tutorial dot org slash nmeict hypen intro",
+      "speaker": "146881",
+      "row_index": 587,
+      "seconds": 11.55,
+      "sha256": "d338641f90c12dfbfeda6f2e93ae9b05cfe166d806023189576f7f9703fe634b",
+      "switchhyper": {
+        "transcript": "spoken hyphen tutorial dot org slash nmeict hyphen intro",
+        "seconds": 0.6864875419996679
+      },
+      "whisper": {
+        "transcript": "इस पर अधिक जानकारी निम्निलिंक पर उपलब्ध है spoken-tutorial.org slash nmeict-intro या script दे",
+        "seconds": 0.3080147081054747
+      }
+    },
+    {
+      "file": "tutorial-628028_K8YJLqIcMPJ5GftE_0098.wav",
+      "id": "628028_K8YJLqIcMPJ5GftE_0098",
+      "domain": "tutorial",
+      "reference": "username के लिए stuserone at gmail dot com प्रविष्ट करें अपना पासवर्ड प्रविष्ट करें",
+      "speaker": "628028",
+      "row_index": 2205,
+      "seconds": 9.55,
+      "sha256": "07ccd5cc3aaf286a1775a40410ceb66401991bd90995cfaeaa5e4da66fb020c6",
+      "switchhyper": {
+        "transcript": "user name के लिए stty1atgchem dot com प्रविष्ट करें अपना password प्रिवस्त करायें",
+        "seconds": 2.208739582914859
+      },
+      "whisper": {
+        "transcript": "यूजर नेम के लिए stuser1 at gmail.com प्रविश्ट करें, अपना पासवर्ड प्रविश्ट करें, साइड इन पर क्लिक करे",
+        "seconds": 0.3893751250579953
+      }
+    },
+    {
+      "file": "tutorial-921151_kvxzesc5pGxL6dnk_0044.wav",
+      "id": "921151_kvxzesc5pGxL6dnk_0044",
+      "domain": "tutorial",
+      "reference": "font name को चुनें जिसे आप उपयोग करना चाहते हैं",
+      "speaker": "921151",
+      "row_index": 2904,
+      "seconds": 4.55,
+      "sha256": "86caf6b3c697ff41a1e5ce1967b919bb0def22e531af00bfc1e66b1a645b7270",
+      "switchhyper": {
+        "transcript": "पॉइंट पर चुनें जिसे आप उपयोग करना चाहते हैं",
+        "seconds": 1.9696712500881404
+      },
+      "whisper": {
+        "transcript": "को चुने जिसे आप उपयोग करना चाहते हैं नीचे दाइं और माशा",
+        "seconds": 0.2773167078848928
+      }
+    },
+    {
+      "file": "tutorial-270589_FV8hkymGWcy53lrf_0053.wav",
+      "id": "270589_FV8hkymGWcy53lrf_0053",
+      "domain": "tutorial",
+      "reference": "यह slide के लेआउट को बदलता है",
+      "speaker": "270589",
+      "row_index": 728,
+      "seconds": 4.55,
+      "sha256": "592f64c3a0bad0bfd317e33ba1d234f0255461c28bc1ab2cd656ebba8ee3352d",
+      "switchhyper": {
+        "transcript": "अब इसे स्क्रिप्ट को चुनें जो slide के layout को मारता है",
+        "seconds": 1.8539275000803173
+      },
+      "whisper": {
+        "transcript": "Content over Content Title को चुने, यह Slide के Layout को बदलता है,",
+        "seconds": 0.21634433302097023
+      }
+    },
+    {
+      "file": "tutorial-834022_lHGLSlYIb1clRBRF_0029.wav",
+      "id": "834022_lHGLSlYIb1clRBRF_0029",
+      "domain": "tutorial",
+      "reference": "इसका मतलब है कि प्रस्तुति में इस्तेमाल प्रत्येक master slide के लिए एक notes master होता है",
+      "speaker": "834022",
+      "row_index": 2648,
+      "seconds": 7.55,
+      "sha256": "c0056b9fb06c524e997ba0052b393156a7a7b19301d8142748515a13bc5cff5a",
+      "switchhyper": {
+        "transcript": "अतः इस स्थिति में यहाँ हमने दो नोट्स मैशर्ट होना प्रदर्शित की है",
+        "seconds": 2.7742549581453204
+      },
+      "whisper": {
+        "transcript": "प्रश्टुती में इस्तिमाल प्रत्यक मास्टर स्लाइड के लिए एक नोट्स मास्टर होता है।",
+        "seconds": 0.349165708059445
+      }
+    },
+    {
+      "file": "tutorial-347099_K5BlLYB9ynemLTVa_0021.wav",
+      "id": "347099_K5BlLYB9ynemLTVa_0021",
+      "domain": "tutorial",
+      "reference": "मानिए कि printout के एक ही पेज में आपको कुछ slides चाहिए",
+      "speaker": "347099",
+      "row_index": 1007,
+      "seconds": 5.55,
+      "sha256": "ffb53ed1e5575418bdb8c96e3d313bed34e9136e189e42b1be8059742aa07598",
+      "switchhyper": {
+        "transcript": "मानने कि printout के एक पेज में आपको कुछ slides चाहियेगी",
+        "seconds": 1.8100977500434965
+      },
+      "whisper": {
+        "transcript": "माने की प्रिंट आउट के एक ही पेज में आपको कुछ स्लाइड्स चाहिए.",
+        "seconds": 0.32510733301751316
+      }
+    },
+    {
+      "file": "tutorial-360746_4oLp3bc9OSJbDrwM_0009.wav",
+      "id": "360746_4oLp3bc9OSJbDrwM_0009",
+      "domain": "tutorial",
+      "reference": "यह code को समझना और बदलना आसान बनाता है",
+      "speaker": "360746",
+      "row_index": 1064,
+      "seconds": 5.55,
+      "sha256": "4e78ae52754f204d05bc93ba1fdb25db13b6ed388d3df5b12eac99ad74629278",
+      "switchhyper": {
+        "transcript": "यह code को समझाना और बदलना आसान बनाता है",
+        "seconds": 1.6569922920316458
+      },
+      "whisper": {
+        "transcript": "करता है यह code को समझाना और बदलना आसान बनाता है।",
+        "seconds": 0.2589207498822361
+      }
+    },
+    {
+      "file": "tutorial-133511_swLUjPHatcTk0wf8_0067.wav",
+      "id": "133511_swLUjPHatcTk0wf8_0067",
+      "domain": "tutorial",
+      "reference": "मैंने  mac os x  पर इसको चला के परखा है परन्तु हम इसे यहाँ पर प्रदर्शित नहीं करेंगे",
+      "speaker": "133511",
+      "row_index": 343,
+      "seconds": 11.55,
+      "sha256": "21f124f8bb9d51c714ba520f894d76b24770ca1ba8842233ca3ca757a3b5595b",
+      "switchhyper": {
+        "transcript": "मैंने magosx पर इसको चलालें पर कहा है परंतु हम इच्छा नहीं कर सकते हॅ",
+        "seconds": 2.752529874909669
+      },
+      "whisper": {
+        "transcript": "मैंने Mac OS X पर इसको चलाखे परका है परन्तु हम इसे यहां परप्रदर्शित नहीं करेंगे अब हम",
+        "seconds": 0.35483937500976026
+      }
+    },
+    {
+      "file": "tutorial-161768_ZQC2TFqLsvNDq9bP_0043.wav",
+      "id": "161768_ZQC2TFqLsvNDq9bP_0043",
+      "domain": "tutorial",
+      "reference": "create पर click करें",
+      "speaker": "161768",
+      "row_index": 632,
+      "seconds": 3.55,
+      "sha256": "482317a3ae638e345542e2982f5ec3d6300412161fc47fd5c9a1374932f77f18",
+      "switchhyper": {
+        "transcript": "create पर click करें",
+        "seconds": 0.4601180839817971
+      },
+      "whisper": {
+        "transcript": "Create पर क्लिक करें. अपने लिए अपने लिए अपने लिए अपने लिए अपने लिए अपने लिए अपने लिए अपन",
+        "seconds": 0.383892250014469
+      }
+    },
+    {
+      "file": "tutorial-791308_kGQKLyQ1HtnUNL1d_0007.wav",
+      "id": "791308_kGQKLyQ1HtnUNL1d_0007",
+      "domain": "tutorial",
+      "reference": "* दिए गए structure के लिए smiles और inchi कीज़ बनाना",
+      "speaker": "791308",
+      "row_index": 2498,
+      "seconds": 4.55,
+      "sha256": "16efdfdcb56e305eb64a3dc6ebc7909dc6edea2f9da68635da7e7752257c1650",
+      "switchhyper": {
+        "transcript": "यह ग्राफ structure के लिए smiles और inchi keys बनाना",
+        "seconds": 1.2923737501259893
+      },
+      "whisper": {
+        "transcript": "दिये गए structure के लिए smiles और inchy keys बनाना",
+        "seconds": 0.21484529203735292
+      }
+    },
+    {
+      "file": "tutorial-610773_nImMxiSAAmCMR3yi_0000.wav",
+      "id": "610773_nImMxiSAAmCMR3yi_0000",
+      "domain": "tutorial",
+      "reference": "libreoffice writer के कई columns में सूचनापत्र बनाने पर spoken tutorial में आपका स्वागत है",
+      "speaker": "610773",
+      "row_index": 2021,
+      "seconds": 7.275,
+      "sha256": "48cce4f925730851885e91ed7ed97180bc38d22be8c2bf32581a775d6bda6a68",
+      "switchhyper": {
+        "transcript": "librarian के कई columns में सूचीबंद है और spoken tutorial मेलको साथ हॉलनगर प्रश्न दिए गए हॅ",
+        "seconds": 2.607428208226338
+      },
+      "whisper": {
+        "transcript": "लिबर आफिस राइडर के कई कॉलंस में सूचना पत्र बनाने पर स्पोकेंट टिटूरल में आपका स्वागत है।",
+        "seconds": 0.4653757920023054
+      }
+    },
+    {
+      "file": "tutorial-478254_aVTioioyNUVPGF4t_0159.wav",
+      "id": "478254_aVTioioyNUVPGF4t_0159",
+      "domain": "tutorial",
+      "reference": "इस mission पर अधिक जानकारी इस लिंक पर उपलब्ध है",
+      "speaker": "478254",
+      "row_index": 1620,
+      "seconds": 6.55,
+      "sha256": "e8e7765caed8b43cbfd81e286689e0699fd37d1c5dfc87aaaf2223cf07a76cb8",
+      "switchhyper": {
+        "transcript": "इस mission पर दिखाई दीक्षा इस link परूपलबद्ध है",
+        "seconds": 1.6629307500552386
+      },
+      "whisper": {
+        "transcript": "इस मिशन पर अदिक जानकारी इस लिंक पर उपलाब्द है",
+        "seconds": 0.29605787503533065
+      }
+    },
+    {
+      "file": "tutorial-388577_LPGZ2Jo8uBX4sx76_0017.wav",
+      "id": "388577_LPGZ2Jo8uBX4sx76_0017",
+      "domain": "tutorial",
+      "reference": "क्या आपने ध्यान दिया कि file को सेव करने के बाद program में कई रंग हैं",
+      "speaker": "388577",
+      "row_index": 1138,
+      "seconds": 6.55,
+      "sha256": "76c192f86fe306306114d83ed42ca03d57c2464857e054fc1847edde173528f9",
+      "switchhyper": {
+        "transcript": "आपने ध्यान दिया कि की पाईलेट को सेव करने के बाद program में कई रंग हैं",
+        "seconds": 2.5564801250584424
+      },
+      "whisper": {
+        "transcript": "आपने ध्यान दिया कि फाइल को सेव करने के बाद प्रोग्राम में कई रंग हैं यह इसलिए",
+        "seconds": 0.38168833311647177
+      }
+    },
+    {
+      "file": "tutorial-957491_4xyIm2P6Xzlin341_0078.wav",
+      "id": "957491_4xyIm2P6Xzlin341_0078",
+      "domain": "tutorial",
+      "reference": "thunderbird failed to find the settings प्रदर्शित हो सकता है",
+      "speaker": "957491",
+      "row_index": 3045,
+      "seconds": 4.55,
+      "sha256": "9b92558ee617f553514b91e66a91d122ff9da0d3d7b98ca6853f6d1df6ad852e",
+      "switchhyper": {
+        "transcript": "terminal बॉट fail to finish the sessions प्रश्न होता है",
+        "seconds": 1.1214604580309242
+      },
+      "whisper": {
+        "transcript": "थंडर बर्ड फेल्ड टू फाइंड दा सेटिंग्स प्रदशित हो सकता है यह दर्शाता है कि",
+        "seconds": 0.35366575000807643
+      }
+    },
+    {
+      "file": "tutorial-656852_dNHXkqqVPqWYhzis_0050.wav",
+      "id": "656852_dNHXkqqVPqWYhzis_0050",
+      "domain": "tutorial",
+      "reference": "add हम छात्र का कुछ ओर विवरण जोडते हैं",
+      "speaker": "656852",
+      "row_index": 2458,
+      "seconds": 5.55,
+      "sha256": "122d41a12c8c58e4f6f9dd7d7486a00cbde337b054539937459401ec8502731b",
+      "switchhyper": {
+        "transcript": "इस चैनल का कुछ और विवरण चुकते हैं",
+        "seconds": 1.634793457807973
+      },
+      "whisper": {
+        "transcript": "चात्र का कुछ और विपरन चोडते हैं। फाइल को बार बार से",
+        "seconds": 0.2835219579283148
+      }
+    },
+    {
+      "file": "tutorial-323507_HgEJsLGKNWSFl8T7_0046.wav",
+      "id": "323507_HgEJsLGKNWSFl8T7_0046",
+      "domain": "tutorial",
+      "reference": "यह विशेषता बहुत उपयोगी है जब documents में अधिक मात्रा में समान text लिखना हो जहाँ आपको पूरा text फिर से लिखने की आवश्यकता नहीं है",
+      "speaker": "323507",
+      "row_index": 915,
+      "seconds": 11.55,
+      "sha256": "f1efb641e92b77eaabe9986cd211ee2e46442c3b9ee8b8af78d8663f4a557cd8",
+      "switchhyper": {
+        "transcript": "document में अधिक मात्रा मेल कम से text लिखना है जहाँ आपको पूर्ण text फिर लेना की शक्ति नहीं हॉल document मेथद बुझना और दबाना भ",
+        "seconds": 4.422120833070949
+      },
+      "whisper": {
+        "transcript": "बहुत उप्योगी है जब documents में अधिक मातरा में समान text लिखना हो जहां आपको पूरा text फिर से लिखने के आवशक्त",
+        "seconds": 0.38358024996705353
+      }
+    },
+    {
+      "file": "tutorial-318923_NhV290ew2hDJfVqc_0096.wav",
+      "id": "318923_NhV290ew2hDJfVqc_0096",
+      "domain": "tutorial",
+      "reference": "document statistics option देखने के लिए नीचे scroll करें",
+      "speaker": "318923",
+      "row_index": 842,
+      "seconds": 4.55,
+      "sha256": "e0aa80a8013c85c31d5537b372d0966141705fd5749e35d61199f983e28eb057",
+      "switchhyper": {
+        "transcript": "स्टेटमेंटिक्स option दिखने के लिए नीचे स्क्रोल करें",
+        "seconds": 1.952280417084694
+      },
+      "whisper": {
+        "transcript": "स्टेटिस्टिक्स ऑप्शन देखने के लिए नीचे स्क्रॉल करें यदि डॉकुमेंट स्टेटिक्स",
+        "seconds": 0.3738983329385519
+      }
+    },
+    {
+      "file": "tutorial-408467_5baFeyjOxK8JQnNG_0058.wav",
+      "id": "408467_5baFeyjOxK8JQnNG_0058",
+      "domain": "tutorial",
+      "reference": "type करें: gcc space static c space hyphen o space stat enter दबाएं",
+      "speaker": "408467",
+      "row_index": 1293,
+      "seconds": 11.55,
+      "sha256": "13aff61d1bc05346a4506312c242fcffa26db6d2d222f0f80e87e106e7ed683b",
+      "switchhyper": {
+        "transcript": "type करें gcc space stat dot c space hyphen o space stat enter दबाएं",
+        "seconds": 1.152391207870096
+      },
+      "whisper": {
+        "transcript": "टाइप करें, gcc space static dot c space hyphen o space stat, enter the by, type",
+        "seconds": 0.19736437499523163
+      }
+    },
+    {
+      "file": "tutorial-598753_406yMKxIdSDHRf8H_0064.wav",
+      "id": "598753_406yMKxIdSDHRf8H_0064",
+      "domain": "tutorial",
+      "reference": "fill field में dropdown menu से color चुनें",
+      "speaker": "598753",
+      "row_index": 1971,
+      "seconds": 5.55,
+      "sha256": "b7d71007fb883f5e8472da39ebbf9a545c7d487dbe78edcdcb8cb25ea65ef67b",
+      "switchhyper": {
+        "transcript": "fill field में drop down menu से color चुनें magenta4 चैनल",
+        "seconds": 1.3114176660310477
+      },
+      "whisper": {
+        "transcript": "फिल फिल्ड में ड्रॉप डाउन मेन्यू से कलर चुने, मैजिन्टा फोर चुने,",
+        "seconds": 0.31034720805473626
+      }
+    },
+    {
+      "file": "tutorial-847066_Bmcrju1ByfdrXE9P_0076.wav",
+      "id": "847066_Bmcrju1ByfdrXE9P_0076",
+      "domain": "tutorial",
+      "reference": "main main में पहले slide sorter टैब पर click करें",
+      "speaker": "847066",
+      "row_index": 2786,
+      "seconds": 5.55,
+      "sha256": "f3780b52ebd2b66e857fdfd2548b8174f2908e00cc9a91979e18c8d75e85c25d",
+      "switchhyper": {
+        "transcript": "main panel में पहले slide story टैब पर click करें",
+        "seconds": 1.1211776251439005
+      },
+      "whisper": {
+        "transcript": "मेन पैन में पहले स्लाइड सौटा टैप पर क्लिक करें।",
+        "seconds": 0.246480125002563
+      }
+    },
+    {
+      "file": "tutorial-453832_n3lwFhZkSdbJkOa0_0025.wav",
+      "id": "453832_n3lwFhZkSdbJkOa0_0025",
+      "domain": "tutorial",
+      "reference": "इसमें अन्य advanced options होते हैं जैसे regular expressions search for styles और कुछ अन्य",
+      "speaker": "453832",
+      "row_index": 1372,
+      "seconds": 11.55,
+      "sha256": "50b1f71406bd86296d2c83ea2a7aa3ab097f057bc3bd1e6e2382c4622a65321c",
+      "switchhyper": {
+        "transcript": "इसमें अन्य advanced options होते हैं जैसे regular expressions search for strings और कुछ अण्वा",
+        "seconds": 2.102955250069499
+      },
+      "whisper": {
+        "transcript": "इसमें अन्या advanced options होते हैं जैसे regular expressions, search for styles और कुछ अन्या.",
+        "seconds": 0.23871041694656014
+      }
+    },
+    {
+      "file": "tutorial-656144_VU6OA7HUqTpQNtm2_0094.wav",
+      "id": "656144_VU6OA7HUqTpQNtm2_0094",
+      "domain": "tutorial",
+      "reference": "अब carbon chain में terminal carbon परमाणु को r1 से label करते हैं",
+      "speaker": "656144",
+      "row_index": 2360,
+      "seconds": 7.55,
+      "sha256": "c76cef410c79e026b571cc499628809e8ec09624ffb5a2dfbb1da83beb55963f",
+      "switchhyper": {
+        "transcript": "अब carbon chain में terminal carbon परमाणु को r1 से लेकर कॉल करते हैं",
+        "seconds": 1.854358458193019
+      },
+      "whisper": {
+        "transcript": "आब कार्बन चेन में टर्मिनल कार्बन परमानों को आरवन से लेबल करते हैं टर्मिनल",
+        "seconds": 0.3223213341552764
+      }
+    },
+    {
+      "file": "tutorial-137494_fpL6MBSZsci9dyAn_0024.wav",
+      "id": "137494_fpL6MBSZsci9dyAn_0024",
+      "domain": "tutorial",
+      "reference": "मानिए कि हम इन मैसेजेस को sender द्वारा श्रेणीबद्ध करते हैं",
+      "speaker": "137494",
+      "row_index": 381,
+      "seconds": 4.55,
+      "sha256": "dbb75422d1377b36f56294af2a498a7f943e4289dcc7c174c8e2d645c187d8e0",
+      "switchhyper": {
+        "transcript": "हम इन messages को center द्वारा श्रृंखला बदलते हैं",
+        "seconds": 1.7516255418304354
+      },
+      "whisper": {
+        "transcript": "मानिय की हम इन मैसेजेज को सेंडर द्वारा श्रीडी बद्ध करते हैं",
+        "seconds": 0.27526008407585323
+      }
+    },
+    {
+      "file": "tutorial-521245_Psh5UDSFbhWLZ3gk_0169.wav",
+      "id": "521245_Psh5UDSFbhWLZ3gk_0169",
+      "domain": "tutorial",
+      "reference": "प्रीफ्रेंसेस को junk settings में बदलें",
+      "speaker": "521245",
+      "row_index": 1894,
+      "seconds": 4.55,
+      "sha256": "03ae9c7fe6d58015806c56779493cfae8782c18e95bbc45b4491d891df31934a",
+      "switchhyper": {
+        "transcript": "प्रिफेन्सेस को जंगल स्टेट्स में बदलें पहले email account डिलीट करें",
+        "seconds": 2.3965289581101388
+      },
+      "whisper": {
+        "transcript": "Preferences को Junk Settings में बदले एक email account डिलीट करें",
+        "seconds": 0.20331487501971424
+      }
+    },
+    {
+      "file": "tutorial-918821_jFTbEEy3BCO5axj5_0038.wav",
+      "id": "918821_jFTbEEy3BCO5axj5_0038",
+      "domain": "tutorial",
+      "reference": "अब फाइल को एक्सपोर्ट करते है file  बटन को फिर से क्लिक करे  export करने के लिए माउस को पकड़कर ड्रैग करे",
+      "speaker": "918821",
+      "row_index": 2850,
+      "seconds": 10.55,
+      "sha256": "0b1bb3a3b409665cdd897ac4170263f7204332cb49652807611898ad770e3397",
+      "switchhyper": {
+        "transcript": "और export करने के लिए mouse को पकड़कर drag करें language की बगल में जो box है उस पर click कर दें",
+        "seconds": 2.7294594580307603
+      },
+      "whisper": {
+        "transcript": "और एक्सपोट करने के लिए माउस को पकड़ कर रैक करें, लांग्विज के बगल में जो बॉक्स है उस पर क्लिक कर",
+        "seconds": 0.38263375009410083
+      }
+    },
+    {
+      "file": "tutorial-508088_RRrEfkw4Rh5TdJkS_0002.wav",
+      "id": "508088_RRrEfkw4Rh5TdJkS_0002",
+      "domain": "tutorial",
+      "reference": "documents को देखना",
+      "speaker": "508088",
+      "row_index": 1624,
+      "seconds": 2.55,
+      "sha256": "c07f6ad64aa25af31120028928184218c0af2a9fe2a03484fa7932b7dec715e1",
+      "switchhyper": {
+        "transcript": "documents को देखना",
+        "seconds": 0.5239225840196013
+      },
+      "whisper": {
+        "transcript": "डॉकिमेंट्स को देखना",
+        "seconds": 0.17454975005239248
+      }
+    },
+    {
+      "file": "tutorial-146881_TkzR0GrQyK0vSTuj_0065.wav",
+      "id": "146881_TkzR0GrQyK0vSTuj_0065",
+      "domain": "tutorial",
+      "reference": "spoken tutorial project talktoateacher project का हिस्सा है भारत सरकार के एमएचआरडी के आईसीटी के माध्यम से राष्ट्रीय साक्षरता mission द्वारा समर्थित है",
+      "speaker": "146881",
+      "row_index": 586,
+      "seconds": 9.55,
+      "sha256": "df6ba292d2ec55b430ce1e9d810a024f0aff05a7b5caf47a9dad5e46e54665c7",
+      "switchhyper": {
+        "transcript": "भारत सरकार के mhrd के आईसीटी के मध्य से राष्ट्रयी साक्षरता mission द्वारा समर्थित है",
+        "seconds": 3.0809854168910533
+      },
+      "whisper": {
+        "transcript": "भारत सरकार के MHRD के ICT के माधिम से राष्ट्रिय साक्षर्ता मिशन द्वारा समर्थित है। इस पर अधिश्टार्�",
+        "seconds": 0.3876980000641197
+      }
+    },
+    {
+      "file": "tutorial-628028_K8YJLqIcMPJ5GftE_0108.wav",
+      "id": "628028_K8YJLqIcMPJ5GftE_0108",
+      "domain": "tutorial",
+      "reference": "save file चुनें ok पर क्लिक करें",
+      "speaker": "628028",
+      "row_index": 2215,
+      "seconds": 4.55,
+      "sha256": "0c7f69180bd14a753e7a47ad0516dee18ebb1aa09fc3006c93722d5065374774",
+      "switchhyper": {
+        "transcript": "save file जन्म ok पर click करें",
+        "seconds": 0.7847136249765754
+      },
+      "whisper": {
+        "transcript": "Save File जुने, OK पर क्लिक करें.",
+        "seconds": 0.18219366716220975
+      }
+    },
+    {
+      "file": "tutorial-921151_kvxzesc5pGxL6dnk_0036.wav",
+      "id": "921151_kvxzesc5pGxL6dnk_0036",
+      "domain": "tutorial",
+      "reference": "fruits txt file इस tutorial के साथ codefile link में उपलब्ध है",
+      "speaker": "921151",
+      "row_index": 2896,
+      "seconds": 8.55,
+      "sha256": "290209566dbba915b62bf0dc6fe6bf5b6416e44aaae02650fc6e269c7d2ecea2",
+      "switchhyper": {
+        "transcript": "txt फाइल इस tutorial के साथ code file link में उपलब्ध है",
+        "seconds": 1.5279119999613613
+      },
+      "whisper": {
+        "transcript": "प्रेट प्रेट प्रेट प्रेट प्रेट प्रेट प्रेट प्रेट प्रेट प्रेट प्रेट प्रेट प्रेट प्रे",
+        "seconds": 0.40177895803935826
+      }
+    },
+    {
+      "file": "tutorial-270589_FV8hkymGWcy53lrf_0011.wav",
+      "id": "270589_FV8hkymGWcy53lrf_0011",
+      "domain": "tutorial",
+      "reference": "उदाहरणस्वरूप हम slides की डिजाइन बदल सकते हैं",
+      "speaker": "270589",
+      "row_index": 686,
+      "seconds": 3.55,
+      "sha256": "beda71308ac210009570262d9321c0f259f3a7b8801ca66d2458ea1f3182a954",
+      "switchhyper": {
+        "transcript": "उदाहरण द्वारा edit कर सकते हैं",
+        "seconds": 1.1898628328926861
+      },
+      "whisper": {
+        "transcript": "एडिट कर सकते हैं। उधारन फ़रूप हम",
+        "seconds": 0.2255948749370873
+      }
+    },
+    {
+      "file": "tutorial-834022_lHGLSlYIb1clRBRF_0049.wav",
+      "id": "834022_lHGLSlYIb1clRBRF_0049",
+      "domain": "tutorial",
+      "reference": "master view toolbar में close master view पर click करें",
+      "speaker": "834022",
+      "row_index": 2668,
+      "seconds": 5.55,
+      "sha256": "d7662737835652f1e6878d033be766419c1d412d91673c94fcf9d578c45be38b",
+      "switchhyper": {
+        "transcript": "master view tool bar में close master view पर click करें",
+        "seconds": 0.8627559170126915
+      },
+      "whisper": {
+        "transcript": "Master View टूल बार में Close Master View पर क्लिक करें.",
+        "seconds": 0.1986627089791
+      }
+    },
+    {
+      "file": "tutorial-347099_K5BlLYB9ynemLTVa_0034.wav",
+      "id": "347099_K5BlLYB9ynemLTVa_0034",
+      "domain": "tutorial",
+      "reference": "अब handouts option के बारे में सीखते हैं file और print पर click करें",
+      "speaker": "347099",
+      "row_index": 1020,
+      "seconds": 5.55,
+      "sha256": "f49dc0994d174d48d09ac190a6f7581604072e2221a978dbc4f205b6f3bda47c",
+      "switchhyper": {
+        "transcript": "अब handles option के बारे में सीखते हैं file और print",
+        "seconds": 1.3652119999751449
+      },
+      "whisper": {
+        "transcript": "अब हेंड आउट्स आप्शन के बारे में सीखते हैं। फाइल और प्रिंट परिंट परिंट परिंट परिंट परिं",
+        "seconds": 0.39814870804548264
+      }
+    },
+    {
+      "file": "tutorial-360746_4oLp3bc9OSJbDrwM_0018.wav",
+      "id": "360746_4oLp3bc9OSJbDrwM_0018",
+      "domain": "tutorial",
+      "reference": "अब अपने keyboard पर एक साथ ctrl + alt + t कीज़ दबाकर terminal खोलें",
+      "speaker": "360746",
+      "row_index": 1073,
+      "seconds": 10.55,
+      "sha256": "7ca8b5a585694a672b444e2dd72e7dcdc57de518404aecb49d16c3748ba80880",
+      "switchhyper": {
+        "transcript": "अब अपने keyboard पर एक साथ ctrl + alt + t कीज दबाकर terminal खोलें",
+        "seconds": 1.7640208331868052
+      },
+      "whisper": {
+        "transcript": "अब अपने कीबोर्ड पर एक साथ Ctrl Alt T की इस दबा कर टामिनल खोलें। टाइब लिए टाइब लिए टाइब लिए �",
+        "seconds": 0.42659829114563763
+      }
+    },
+    {
+      "file": "tutorial-133511_swLUjPHatcTk0wf8_0011.wav",
+      "id": "133511_swLUjPHatcTk0wf8_0011",
+      "domain": "tutorial",
+      "reference": "सूचि को स्क्रोल करने पर  एक्सफिग द्वारा फीडबैक डायग्राम कैसे बनाएं  इस स्पोकेन ट्युटोरियल में मौजूद  feedbackfig  फाइल को देखेंगे",
+      "speaker": "133511",
+      "row_index": 287,
+      "seconds": 10.55,
+      "sha256": "c2b09f585370cfab54fdd2e2688607f5aaa99cab80210b114ae1ba53f962092c",
+      "switchhyper": {
+        "transcript": "सूची को स्क्रोल करने पर ext द्वारा फेफड़े डायगम्प कैसे बनाएं spoken tutorial में मौजूद है इसफेफ़्डऍक टैब मेल जुए फ",
+        "seconds": 4.564806916983798
+      },
+      "whisper": {
+        "transcript": "सूची को स्क्रोल करने पर एक स्विक द्वारा फीडबाइक डायग्रम कैसे बनाएं इस पोकन ट्युटारियल में म�",
+        "seconds": 0.3834321249742061
+      }
+    },
+    {
+      "file": "tutorial-161768_ZQC2TFqLsvNDq9bP_0018.wav",
+      "id": "161768_ZQC2TFqLsvNDq9bP_0018",
+      "domain": "tutorial",
+      "reference": "कृपया इस website का अनुकरण करें और इस वेब suite पर दिए गए निर्देशों का अनुकरण करके लिबर ऑफिस suite download करें",
+      "speaker": "161768",
+      "row_index": 607,
+      "seconds": 9.55,
+      "sha256": "c344c60f8fcaa0c6584ba88223e241b5418a824fd99a622baa085351a09cb152",
+      "switchhyper": {
+        "transcript": "कृपया इस सेब्सटी का अनुक्रमण करें और इतिहास पर दिए गए निर्देशों का anukraman करके लेबर ऑफ़िस्टॉडल करे",
+        "seconds": 4.214312291005626
+      },
+      "whisper": {
+        "transcript": "के लिए कृपिया इस लेब साइट का अनुकरन करें और इस लेब साइट पर दिये गए निजदेशों का अनुकरन कर",
+        "seconds": 0.3844622920732945
+      }
+    },
+    {
+      "file": "tutorial-791308_kGQKLyQ1HtnUNL1d_0126.wav",
+      "id": "791308_kGQKLyQ1HtnUNL1d_0126",
+      "domain": "tutorial",
+      "reference": "इस mission पर अधिक जानकारी इस link पर उपलब्ध है",
+      "speaker": "791308",
+      "row_index": 2617,
+      "seconds": 6.55,
+      "sha256": "96c84b8327c3b356f3860061f592075f1c185fceb1827551fc3fe129c60af6b3",
+      "switchhyper": {
+        "transcript": "इस mission पर अधिक जानकारी इस link पर पुलक्त है",
+        "seconds": 1.5737732090055943
+      },
+      "whisper": {
+        "transcript": "इस मिशन पर अधिक जानकारी इस लिंक पर उपलगत है",
+        "seconds": 0.2597778330091387
+      }
+    },
+    {
+      "file": "tutorial-610773_nImMxiSAAmCMR3yi_0022.wav",
+      "id": "610773_nImMxiSAAmCMR3yi_0022",
+      "domain": "tutorial",
+      "reference": "हम मोटे अक्षरों में font size 15 के साथ इसका शीर्षक nature देंगे",
+      "speaker": "610773",
+      "row_index": 2043,
+      "seconds": 6.55,
+      "sha256": "ff19044b682b237158527a77d6aa2551bbcff1e2667f366783bc851bacc4cdec",
+      "switchhyper": {
+        "transcript": "हम मौत अच्छाश्रेणों में font size पन्ना के साथ इसका शीर्षक निकलता है",
+        "seconds": 2.5546070002019405
+      },
+      "whisper": {
+        "transcript": "लेक लिखते हैं हम मोटे अक्षरों में font size 15 के साथ इसका शीरशक नेचे",
+        "seconds": 0.29802512493915856
+      }
+    },
+    {
+      "file": "tutorial-478254_aVTioioyNUVPGF4t_0105.wav",
+      "id": "478254_aVTioioyNUVPGF4t_0105",
+      "domain": "tutorial",
+      "reference": "ध्यान chain कि carbon chain कोई भी परमाणु नहीं रखती है",
+      "speaker": "478254",
+      "row_index": 1566,
+      "seconds": 5.55,
+      "sha256": "99c7aadf6cfe767987443e6e20d5ed27f87d8f06b55ea92a5e0e4cdb25e9d2d6",
+      "switchhyper": {
+        "transcript": "ध्यान दें कि carbon chain को बहुत भी परमाणु नहीं रखती है",
+        "seconds": 2.099632916972041
+      },
+      "whisper": {
+        "transcript": "ध्यान दें कि कार्बन चेन कोई भी परमाणू नहीं रखती है।",
+        "seconds": 0.2753712080884725
+      }
+    },
+    {
+      "file": "tutorial-388577_LPGZ2Jo8uBX4sx76_0098.wav",
+      "id": "388577_LPGZ2Jo8uBX4sx76_0098",
+      "domain": "tutorial",
+      "reference": "line numbers सम्मिलित करना और टैक्स्ट को wrap करना सीखा",
+      "speaker": "388577",
+      "row_index": 1219,
+      "seconds": 4.55,
+      "sha256": "f008f785539d4af5f62ce3b8540fd4acc16cdc290bd470a3f0217e607397029a",
+      "switchhyper": {
+        "transcript": "यहाँ आपको कुछ नंबर समिटल करना और text को वृद्धि करके चलाता है",
+        "seconds": 2.786231624893844
+      },
+      "whisper": {
+        "transcript": "राइन नमबर सम्मिलित करना और टेक्स को रैप करना सीथा यहां आप",
+        "seconds": 0.29263366712257266
+      }
+    },
+    {
+      "file": "tutorial-957491_4xyIm2P6Xzlin341_0114.wav",
+      "id": "957491_4xyIm2P6Xzlin341_0114",
+      "domain": "tutorial",
+      "reference": "स्माइली सूची से smile पर क्लिक करें स्माइली प्रविष्ट होता है",
+      "speaker": "957491",
+      "row_index": 3079,
+      "seconds": 7.55,
+      "sha256": "1b5d22569d5a80656be21143fc9cc0561808329ccb561fd9398985e2a9138453",
+      "switchhyper": {
+        "transcript": "स्मारित फेस कैन पर click करें स्मैली सौिची से स्टाल पर क्लिक करके smail प्रविष्ट होता है",
+        "seconds": 3.3338648749049753
+      },
+      "whisper": {
+        "transcript": "smiley face icon पर click करें smiley सूची से smile पर click करें smiley प्रविष्ट होता है",
+        "seconds": 0.2713631249498576
+      }
+    },
+    {
+      "file": "tutorial-656852_dNHXkqqVPqWYhzis_0074.wav",
+      "id": "656852_dNHXkqqVPqWYhzis_0074",
+      "domain": "tutorial",
+      "reference": "invitation txt और invitation1 txt files में परिवर्तित कंटेंट पर ध्यान दें",
+      "speaker": "656852",
+      "row_index": 2482,
+      "seconds": 8.55,
+      "sha256": "9162f9e315ca18e5aeb82bfee19c9f6a75fd366456e93925cc4f8ff0a224bee4",
+      "switchhyper": {
+        "transcript": "इस टैब में परिभाषा के बाद इन्विज़िटेशन 1 txt files मेल परविरुद्ध कंटेंट पर ध्यान दें",
+        "seconds": 3.3677826249040663
+      },
+      "whisper": {
+        "transcript": "और invitation1.txt files में परिवर्थित content पर ध्यान देई नीचे दिये गए link और",
+        "seconds": 0.2980962498113513
+      }
+    },
+    {
+      "file": "tutorial-323507_HgEJsLGKNWSFl8T7_0064.wav",
+      "id": "323507_HgEJsLGKNWSFl8T7_0064",
+      "domain": "tutorial",
+      "reference": "तो पहले text education details को चुनें फिर font name स्थान में down arrow पर click करें",
+      "speaker": "323507",
+      "row_index": 933,
+      "seconds": 8.55,
+      "sha256": "979cc2084b3d09b39b0452ed2ea9985002146adc5d6fc820fc3ab93b6fa71dd1",
+      "switchhyper": {
+        "transcript": "तो पहले text editing ट्यूटोरियल को चुनें फिर font menu स्थान में down arrow पर click करें",
+        "seconds": 2.359803209081292
+      },
+      "whisper": {
+        "transcript": "तो पहले टेक्स्ट एडुकेशन डीटेल्स को चुनें, फिर फॉन्ट नेम स्थान में डाउन एरो पर क्लिक करें,",
+        "seconds": 0.39711000001989305
+      }
+    },
+    {
+      "file": "tutorial-318923_NhV290ew2hDJfVqc_0068.wav",
+      "id": "318923_NhV290ew2hDJfVqc_0068",
+      "domain": "tutorial",
+      "reference": "main menu से tools और manage snippets पर click करें",
+      "speaker": "318923",
+      "row_index": 814,
+      "seconds": 5.55,
+      "sha256": "cdfe3f35553654facf887647f80b6f01b2e11c2bf69b4c92c7723d14fe42eaaf",
+      "switchhyper": {
+        "transcript": "इस उपयोग से tools और manage snippets पर click करें",
+        "seconds": 1.1170706248376518
+      },
+      "whisper": {
+        "transcript": "से Tools और Manage Snippets पर क्लिक करें Snippets सूची में",
+        "seconds": 0.20886691589839756
+      }
+    },
+    {
+      "file": "tutorial-408467_5baFeyjOxK8JQnNG_0036.wav",
+      "id": "408467_5baFeyjOxK8JQnNG_0036",
+      "domain": "tutorial",
+      "reference": "हमें एक error मिलती है: filescope declaration of i specifies auto",
+      "speaker": "408467",
+      "row_index": 1271,
+      "seconds": 7.55,
+      "sha256": "79244e5bfe35b2de47b8690932c8925077756a32913c69450233ec350692c279",
+      "switchhyper": {
+        "transcript": "हमें एक error मिलती है file scope declaration of i space is auto",
+        "seconds": 1.2124842919874936
+      },
+      "whisper": {
+        "transcript": "हमें एक error मिलती है, file scope declaration of I specifies auto.",
+        "seconds": 0.17712937504984438
+      }
+    },
+    {
+      "file": "tutorial-598753_406yMKxIdSDHRf8H_0041.wav",
+      "id": "598753_406yMKxIdSDHRf8H_0041",
+      "domain": "tutorial",
+      "reference": "ध्यान दें कि जो हमने हल्का नीला रंग चुना है वह slide पर लागू हो गया है",
+      "speaker": "598753",
+      "row_index": 1948,
+      "seconds": 6.55,
+      "sha256": "7e66a897d8f05f29623d9fbcdf520dc277d04faa56d92f096a990dd747301919",
+      "switchhyper": {
+        "transcript": "क्योंकि जो हमने हल का निलांतर रंग चुना है वह slide पर लागू हो गया हो",
+        "seconds": 2.857602749951184
+      },
+      "whisper": {
+        "transcript": "कि जो हमने हलका नीला रंग चुना है वह स्लाइड पर लागू हो गया है।",
+        "seconds": 0.3023991668596864
+      }
+    },
+    {
+      "file": "tutorial-847066_Bmcrju1ByfdrXE9P_0040.wav",
+      "id": "847066_Bmcrju1ByfdrXE9P_0040",
+      "domain": "tutorial",
+      "reference": "अब बायाँ mouse button दबाएँ slides 3 और 4 के बीच slide को drag और drop करें",
+      "speaker": "847066",
+      "row_index": 2750,
+      "seconds": 8.55,
+      "sha256": "1221357cb0be5bc82fdbbe9c746c884bd277846e8af6eb36a417ff0ec8b7c4a3",
+      "switchhyper": {
+        "transcript": "dot button दबाएं slides 3 और 4 के बीच slide को drag औँड drop करें",
+        "seconds": 1.8070268749725074
+      },
+      "whisper": {
+        "transcript": "बटन डबाएं स्लाइड्स 3 और 4 के बीच स्लाइड को ड्रैग और ड्रॉप करें स्लाइड्स",
+        "seconds": 0.3585756670217961
+      }
+    },
+    {
+      "file": "tutorial-453832_n3lwFhZkSdbJkOa0_0072.wav",
+      "id": "453832_n3lwFhZkSdbJkOa0_0072",
+      "domain": "tutorial",
+      "reference": "options टैब पर click करें",
+      "speaker": "453832",
+      "row_index": 1419,
+      "seconds": 3.55,
+      "sha256": "fede3a475ab75a16a90adcf9f828cf527c435edd16427d467d226c299e3e76b7",
+      "switchhyper": {
+        "transcript": "options टैब पर click करें",
+        "seconds": 0.7814547920133919
+      },
+      "whisper": {
+        "transcript": "करें, Options टैब पर क्लिक करें,",
+        "seconds": 0.17610733397305012
+      }
+    },
+    {
+      "file": "tutorial-656144_VU6OA7HUqTpQNtm2_0081.wav",
+      "id": "656144_VU6OA7HUqTpQNtm2_0081",
+      "domain": "tutorial",
+      "reference": "ऊपरी टूलबार पर relayout the structures button पर click करें structures ठीक से अलाइन होते हैं",
+      "speaker": "656144",
+      "row_index": 2347,
+      "seconds": 9.55,
+      "sha256": "82d15c572dcceb4c7317b334780666f2f924db79d5b6ac2402796f545a0d20c8",
+      "switchhyper": {
+        "transcript": "उपर्युक्त टैब पर re layout structures button पर click करें structures ठीक से अलाइन होते हैं",
+        "seconds": 2.4294704170897603
+      },
+      "whisper": {
+        "transcript": "उपरी टूल बार पर री ले आउट दे स्ट्रक्चर्स बटन पर क्लिक करें स्ट्रक्चर्स ठीक से अलाइन होते हैं",
+        "seconds": 0.39188758307136595
+      }
+    },
+    {
+      "file": "tutorial-137494_fpL6MBSZsci9dyAn_0045.wav",
+      "id": "137494_fpL6MBSZsci9dyAn_0045",
+      "domain": "tutorial",
+      "reference": "इनबॉक्स में पहले मेल को important के रूप में और दूसरे मेल को work के रूप में टैग करें",
+      "speaker": "137494",
+      "row_index": 402,
+      "seconds": 8.55,
+      "sha256": "d448857db2c6a066f5312d5b9192508877aa93ec2ba67b52071292ddedfaa130",
+      "switchhyper": {
+        "transcript": "इस बॉक्स में पहले मेल को इम्पोर्टन्ट के रूप मेथद और दूसरे मैल को war के साथ जुड़ा है",
+        "seconds": 3.8931244160048664
+      },
+      "whisper": {
+        "transcript": "क्लिक करें इन बॉक्स में पहले मेल को इंपॉर्टन के रूप में और दूसरे मेल को वर्क के रूप",
+        "seconds": 0.3511341668199748
+      }
+    },
+    {
+      "file": "tutorial-521245_Psh5UDSFbhWLZ3gk_0175.wav",
+      "id": "521245_Psh5UDSFbhWLZ3gk_0175",
+      "domain": "tutorial",
+      "reference": "spoken tutorials का उपयोग करके कार्यशालाएँ भी चलाते हैं",
+      "speaker": "521245",
+      "row_index": 1900,
+      "seconds": 3.55,
+      "sha256": "a85fd833451d5ce2795b42e1ed38a628acfb3f2a8e4288bc0960dfa9bcb25bc5",
+      "switchhyper": {
+        "transcript": "अब हम spoken tutorial का उपयोग करके कार्यालय भी चलाते हैं",
+        "seconds": 1.890501042129472
+      },
+      "whisper": {
+        "transcript": "स्पुकेंटिडोल का उप्योग करके कारेशालाएं भी चलाते हैं।",
+        "seconds": 0.27838054206222296
+      }
+    },
+    {
+      "file": "tutorial-918821_jFTbEEy3BCO5axj5_0041.wav",
+      "id": "918821_jFTbEEy3BCO5axj5_0041",
+      "domain": "tutorial",
+      "reference": "आप के लिए एक नियत कार्य है अलग अलग चीज़े बॉक्स में रखे polyline पॉलीलाइन की मदद से समकोण याने रेक्टैंगगल बनाएआकृति में एरो की साइज़ तथा उनकी दिशा को बदले",
+      "speaker": "918821",
+      "row_index": 2853,
+      "seconds": 10.55,
+      "sha256": "25bdbe478b8dd72256e5d72d852d08abb9496cbfcce4c201c07e4c6b7ba87749",
+      "switchhyper": {
+        "transcript": "अलग अलग सीखें box में रखेह fill line की मदद से sample colour यानि rectangle बनाएँ आकृति मेल्ओरा की size तथा उसकी दिशा को बदलें",
+        "seconds": 3.933046832913533
+      },
+      "whisper": {
+        "transcript": "अलग अलग चीजे बॉक्स में रखें, पॉली लाइन की मदद से समकून यानि रिक्टैंगल बनाएं, आकरिती में �",
+        "seconds": 0.3861789999064058
+      }
+    },
+    {
+      "file": "tutorial-508088_RRrEfkw4Rh5TdJkS_0051.wav",
+      "id": "508088_RRrEfkw4Rh5TdJkS_0051",
+      "domain": "tutorial",
+      "reference": "आप अपनी resume odt file का प्रिव्यू देख सकते हैं",
+      "speaker": "508088",
+      "row_index": 1673,
+      "seconds": 6.55,
+      "sha256": "6fcc534a9a124be9ea7263682415751cf0677c0d79b65f6e1771521433ea0e64",
+      "switchhyper": {
+        "transcript": "अब अपनी resume dot ot file का प्रविष्टि देख सकते हैं",
+        "seconds": 1.6310751670971513
+      },
+      "whisper": {
+        "transcript": "अब अपने resume.odity फाइल का preview देख सकते हैं।",
+        "seconds": 0.21358629199676216
+      }
+    },
+    {
+      "file": "tutorial-146881_TkzR0GrQyK0vSTuj_0012.wav",
+      "id": "146881_TkzR0GrQyK0vSTuj_0012",
+      "domain": "tutorial",
+      "reference": "राइटर में शुरूआत के लिए applications  office और libreoffice writer पर क्लिक करें",
+      "speaker": "146881",
+      "row_index": 533,
+      "seconds": 9.55,
+      "sha256": "089934c6a482e3518661aeccb931099cace52ab0c78307b9e6d30e7c734d95d3",
+      "switchhyper": {
+        "transcript": "writer में वृद्धि के लिए applications office और libreoffice writer पर click करें",
+        "seconds": 1.6182555828709155
+      },
+      "whisper": {
+        "transcript": "राइटर में शरुआत के लिए एप्लिकेशन्स आफिस और लिबर आफिस राइटर पर क्लिक करें।",
+        "seconds": 0.3584437498357147
+      }
+    },
+    {
+      "file": "tutorial-628028_K8YJLqIcMPJ5GftE_0028.wav",
+      "id": "628028_K8YJLqIcMPJ5GftE_0028",
+      "domain": "tutorial",
+      "reference": "ईमेल के लिए userone at gmail dot com प्रविष्ट करें",
+      "speaker": "628028",
+      "row_index": 2135,
+      "seconds": 5.55,
+      "sha256": "c65c7b2c7199a697a8ea0d7c233b5a0d35bc0b2bc37d513b33d1b9c22ea24357",
+      "switchhyper": {
+        "transcript": "email के लिए user1@gmail dot com प्रविष्ट करें",
+        "seconds": 1.2325327079743147
+      },
+      "whisper": {
+        "transcript": "इमेल के लिए user1 at gmail.com परविश्ट करें",
+        "seconds": 0.20876770792528987
+      }
+    },
+    {
+      "file": "tutorial-921151_kvxzesc5pGxL6dnk_0079.wav",
+      "id": "921151_kvxzesc5pGxL6dnk_0079",
+      "domain": "tutorial",
+      "reference": "मैं grapes और apples शब्द को गलत कर दूँगी जैसे दिख रहा है",
+      "speaker": "921151",
+      "row_index": 2939,
+      "seconds": 6.55,
+      "sha256": "45a79ece6d3674a19f0a625d6edf4b815629a5b941139a53d29b998e4c3a31f7",
+      "switchhyper": {
+        "transcript": "grapes और apples शब्द को घटक कर दूँगी जैसे दिखाया है",
+        "seconds": 2.0614776250440627
+      },
+      "whisper": {
+        "transcript": "ग्रेप्स और एप्ल्स शब्द को गलत कर दूंगी जैसे दिख रहा है मेन मेन्यू से तूर",
+        "seconds": 0.3385334578342736
+      }
+    },
+    {
+      "file": "tutorial-270589_FV8hkymGWcy53lrf_0025.wav",
+      "id": "270589_FV8hkymGWcy53lrf_0025",
+      "domain": "tutorial",
+      "reference": "यह इसलिए क्योंकि हम overview slide पर थे जब हमने outline टैब को चुना",
+      "speaker": "270589",
+      "row_index": 700,
+      "seconds": 6.55,
+      "sha256": "b9b575d22cf5ff39945863fa6b9ff86e35baddb24cdce78f1e171214cbf2d53b",
+      "switchhyper": {
+        "transcript": "क्योंकि हम online slide पर है जहाँ हमने online टैब को चुना",
+        "seconds": 2.075315749971196
+      },
+      "whisper": {
+        "transcript": "क्योंकि हम ओवर्वीव स्लाइड पर थे जब हमने आउटलाइन टैब को चुना आप देख सकते हैं कि इन आई",
+        "seconds": 0.39721508393995464
+      }
+    },
+    {
+      "file": "tutorial-834022_lHGLSlYIb1clRBRF_0069.wav",
+      "id": "834022_lHGLSlYIb1clRBRF_0069",
+      "domain": "tutorial",
+      "reference": "date and time box को check करें",
+      "speaker": "834022",
+      "row_index": 2688,
+      "seconds": 3.55,
+      "sha256": "c59b611bade7247cae2c2d52b77b21e826c67d1fabf9efc1cdd83c9467943c4b",
+      "switchhyper": {
+        "transcript": "यह इसका एक उदाहरण है",
+        "seconds": 1.0971942499745637
+      },
+      "whisper": {
+        "transcript": "Date & Time box को चेक करें, Original Color box को चेक",
+        "seconds": 0.1869370830245316
+      }
+    },
+    {
+      "file": "tutorial-347099_K5BlLYB9ynemLTVa_0012.wav",
+      "id": "347099_K5BlLYB9ynemLTVa_0012",
+      "domain": "tutorial",
+      "reference": "slides हैण्डआउट्स notes और outline हम slides option चुनते हैं",
+      "speaker": "347099",
+      "row_index": 998,
+      "seconds": 7.55,
+      "sha256": "dd4ef973b196743ae659cf9cb46bb634e9f0b87237d8888960fc221f07a42d88",
+      "switchhyper": {
+        "transcript": "slides headings notes और outline हम slides option चुनते हैं",
+        "seconds": 1.1266995000187308
+      },
+      "whisper": {
+        "transcript": "की सुविधा देते हैं. Slides, Handouts, Notes और Outline हम Slides Option चुनते हैं.",
+        "seconds": 0.2794695000629872
+      }
+    },
+    {
+      "file": "conversation-audio_514.wav",
+      "id": "audio_514",
+      "domain": "conversation",
+      "reference": "ऐसे कई तरह के scooters पे police आपको नजर आएगी ध्यान रखती हुई",
+      "speaker": null,
+      "row_index": 111,
+      "seconds": 4.0,
+      "sha256": "8a23343e9787d4bca60ef35b2926b062191f08cb8df8f3d299b99e082fa052ac",
+      "switchhyper": {
+        "transcript": "कृपया कुछ तरीके से cursor पेले साथ आपने नहीं मिला त्योहार रखती है",
+        "seconds": 2.8753270828165114
+      },
+      "whisper": {
+        "transcript": "एक से कई तरह की स्कूतर्स पे पुलिस आपको नजर आएगी तुछान दुखती हुई",
+        "seconds": 0.350647791987285
+      }
+    },
+    {
+      "file": "conversation-audio_1453.wav",
+      "id": "audio_1453",
+      "domain": "conversation",
+      "reference": "तेरी रामायण का रावण हूं मैं अगर अवनी के लिए नहीं आया ना मैं तो singham असली मराठा नहीं",
+      "speaker": null,
+      "row_index": 310,
+      "seconds": 11.6,
+      "sha256": "e4f58948f192f53a65680e1cd07ff8a87706a773f80a104431965eca35bf441e",
+      "switchhyper": {
+        "transcript": "यह रामायण निकलने का रूप में आता है अगर रहीनी के लिए नहीं आ रमन हूँ तो सिग्नमेंट सभी मौजूद हॉगी का सब",
+        "seconds": 4.451701124897227
+      },
+      "whisper": {
+        "transcript": "तो सिंगम असली मराथान में एविकार इस अविकार इस अविकार इस अविकार इस अविकार इस अविकार इस अविक",
+        "seconds": 0.4267281249631196
+      }
+    },
+    {
+      "file": "conversation-audio_510.wav",
+      "id": "audio_510",
+      "domain": "conversation",
+      "reference": "अब देखो पुल के दोनों तरफ tent ही tent हैं यहाँ हज़ारों साधु सन्यासी और श्रद्धालु रह रहे हैं",
+      "speaker": null,
+      "row_index": 379,
+      "seconds": 6.1000625,
+      "sha256": "9ebb8b0ed4b7dd03bd7666ee1e8cc33ab7fd83ee3feb4b0bacbb9825e579c378",
+      "switchhyper": {
+        "transcript": "अब देखो कुल दोनों ओर tentent हार्वर्ड सैंक्स श्रीमति बहुमुख्य और अन्तर्गत रहे",
+        "seconds": 3.1612381250597537
+      },
+      "whisper": {
+        "transcript": "अब देखो पुल के दोनों तरफ टेंट ही टेंट हैं यहां हजारों सादू, सन्यासिय और स्रडालू रह रहे हैं",
+        "seconds": 0.4192166670691222
+      }
+    },
+    {
+      "file": "conversation-audio_501.wav",
+      "id": "audio_501",
+      "domain": "conversation",
+      "reference": "तो हम हैं इस वक्त कुंभ 2019 प्रयाग राज में world का एक ये record है largest human gathering का",
+      "speaker": null,
+      "row_index": 391,
+      "seconds": 10.8,
+      "sha256": "56eb18c64678e04c629cd787fe0fc4270ab66a6231b344ecbb1ba6b5a51a5424",
+      "switchhyper": {
+        "transcript": "इस विषय के लिए नाइज़िसी बन्द संख्या हम है इस शब्द को जुड़ता हूँ कुम्भ 2017 पर आई राज में view की की record हॉल की",
+        "seconds": 4.291697083041072
+      },
+      "whisper": {
+        "transcript": "तो हम है इस वक्त कुम्ड 2019 पर्याग राज में वर्ल्ड का एक ये रिकॉर्ड है लार्जेस्ट हुमन गैदरिंग र",
+        "seconds": 0.4213492500130087
+      }
+    },
+    {
+      "file": "conversation-audio_504.wav",
+      "id": "audio_504",
+      "domain": "conversation",
+      "reference": "साधु संतों ने घोषणा की है देहदान यानी कि body donation की परंपरा शुरू करने की उनके इस दुनिया के जाने के बाद medical research में उनकी body को donate किया जाएगा",
+      "speaker": null,
+      "row_index": 446,
+      "seconds": 11.0,
+      "sha256": "896463f0284154c958523440bac523d90a828450ea2c1f016fd74d38334103c6",
+      "switchhyper": {
+        "transcript": "साधारण संतुलनों जो घोषित की है देखा यानि कि बॉडिंग डिझेलन्शन के परमाणु श्रृंखला शुरू करने के बाद उनकी",
+        "seconds": 4.349544875090942
+      },
+      "whisper": {
+        "transcript": "सादू संतों ने घोषना की है देदान यानि की बॉडी डोनेशन की परंपरा शुरू करने का तो उनके इस दुनिया",
+        "seconds": 0.41112512489780784
+      }
+    },
+    {
+      "file": "conversation-audio_517.wav",
+      "id": "audio_517",
+      "domain": "conversation",
+      "reference": "और उसी will smith की ये clip ai ने 2024 में बनाई",
+      "speaker": null,
+      "row_index": 629,
+      "seconds": 3.9,
+      "sha256": "30677a51fba2e56ebd68c63e96ac0ecd73fa3186d27eb23c7bef3d8236c8be0d",
+      "switchhyper": {
+        "transcript": "और उसी विषमांक के एक click at 224 में लगा",
+        "seconds": 1.5221352081280202
+      },
+      "whisper": {
+        "transcript": "और उसी विल स्मित की ये क्लिप AI NET 2024 में मनाई",
+        "seconds": 0.23387749982066453
+      }
+    },
+    {
+      "file": "conversation-audio_62.wav",
+      "id": "audio_62",
+      "domain": "conversation",
+      "reference": "words impact create करते हैं दूसरों पे और वो positive होगा या negative होगा वो आप पे depend करता है",
+      "speaker": null,
+      "row_index": 714,
+      "seconds": 6.1,
+      "sha256": "f1979fb559dfb8f56f5b2adbd633eafc49423fcf3054c45ece2d5ff81f624e80",
+      "switchhyper": {
+        "transcript": "इस बात के लिए दो विषय्यक इमेंट करते हैं दूसरे पर और उसे positive होगा या negative होga जो आप पढ़ने के साथ डालता हूँ",
+        "seconds": 4.206924208905548
+      },
+      "whisper": {
+        "transcript": "इंपक्ट क्रियेट करते हैं दूसरों पे और वो पॉजिटिव होगा ये नेगिटिव होगा वो आप पे डिपेंड",
+        "seconds": 0.3917551659978926
+      }
+    },
+    {
+      "file": "conversation-audio_217.wav",
+      "id": "audio_217",
+      "domain": "conversation",
+      "reference": "ये तो वो है ये उमर का al jihad हर बार हर बार al jihad al jihad the jihad you will break things",
+      "speaker": null,
+      "row_index": 831,
+      "seconds": 6.5,
+      "sha256": "eba3b9b4daee1b4570fe61bc48357079f8f11ea04a83936e0782cd99af3673a6",
+      "switchhyper": {
+        "transcript": "यह वो है यो u अलगजाहरु और बार लिखा था अपलोड क्यों भी दें",
+        "seconds": 2.537934249965474
+      },
+      "whisper": {
+        "transcript": "यह तो गो है यह उमर कर दो जिहार अजिए अजिए अजिए अजिए अजिए अजिए अजिए अजिए अजिए अज",
+        "seconds": 0.4024108329322189
+      }
+    },
+    {
+      "file": "conversation-audio_511.wav",
+      "id": "audio_511",
+      "domain": "conversation",
+      "reference": "so ये हम एक पुल से गुज़र रहे हैं और इस तरह के 22 पुल यहां पे बनाए गए हैं",
+      "speaker": null,
+      "row_index": 899,
+      "seconds": 5.1000625,
+      "sha256": "1c479dac76fd76357c1159a9befe41ac1824a473a8d34ad8fcb1d526cb7c615b",
+      "switchhyper": {
+        "transcript": "यह हम एक पूल से बगल रख रहे हैं और इस तरह की by स्पोलियों थामा गए हृत्यन वाले भी जुड़ें",
+        "seconds": 3.6523147081024945
+      },
+      "whisper": {
+        "transcript": "तो ही हम एक पोल से गुजर रहे हैं और इस तरह के 22 पोल यहां पर बनाए गए हैं।",
+        "seconds": 0.3231541670393199
+      }
+    },
+    {
+      "file": "conversation-audio_143.wav",
+      "id": "audio_143",
+      "domain": "conversation",
+      "reference": "मेरा एक ही संदेश है की वो राज धर्म का पालन करे hardware वालों की सोच क्या होती है hard work वालों की सोच क्या होती है अरे ये ना पंजाब दी खुशबू",
+      "speaker": null,
+      "row_index": 1055,
+      "seconds": 11.9553125,
+      "sha256": "036b0823fca47e715a1f8e6b1151d2a3a4fdf3fb8fbced7647a689e8f9e8b4fd",
+      "switchhyper": {
+        "transcript": "यह एक समद्विधाता है कि यह मुझे राजराष्ट्र का पालन करना चाहती हूँ अर्थात आप ने पंजाब भट्टों की शिक्षा क्या",
+        "seconds": 4.371113209053874
+      },
+      "whisper": {
+        "transcript": "जड़ा एकी समदेशे की राज धर्म का पालन करें हार्डवर वालों की सोच क्या होती है हार्डवर्क वालों की सोच",
+        "seconds": 0.40430220821872354
+      }
+    },
+    {
+      "file": "conversation-audio_1322.wav",
+      "id": "audio_1322",
+      "domain": "conversation",
+      "reference": "for no apparent reason क्यों बनाया उसको gay भाई भाई वो अपनी मम्मी को मारना चाहता था वो सही था मतलब वो evil दिखाया था he was an evil kid क्यों भाई किसके साथ gay है brian",
+      "speaker": null,
+      "row_index": 1086,
+      "seconds": 10.7,
+      "sha256": "d1ce7a20c5dbc8eec37a5183271a9e8bcc1eaca49cf92986bd82327d25f860dc",
+      "switchhyper": {
+        "transcript": "for no of parameters ब्रिज्य वो शामिल है और उसे एक parameter कहा गया था भी अपनी मीटी को मारना चाहता तो सही हूँ",
+        "seconds": 3.682110665831715
+      },
+      "whisper": {
+        "transcript": "वो बनाया उसको गे भाई भाई वो अपनी मम्मी को मारना ना था वो सही था मैं दो वो इवल दिखाया था वो बाई",
+        "seconds": 0.40500600007362664
+      }
+    },
+    {
+      "file": "conversation-audio_1802.wav",
+      "id": "audio_1802",
+      "domain": "conversation",
+      "reference": "हम में से बहुत से लोग छोड़ो category का part इसलिए बन जाते हैं क्योंकि हम conditions के perfect होने की wait करते रहते हैं",
+      "speaker": null,
+      "row_index": 1652,
+      "seconds": 6.9,
+      "sha256": "ab4f82d18c786fbd935692ecf06d9aa903e79c55d3cd0deb15382d90acda30e7",
+      "switchhyper": {
+        "transcript": "हम से बहुत से loops छोड़ दें category का पार इसलिए बन जाते क्योंकि हम conditions के प्रेक्षण होने की wait करते हैं",
+        "seconds": 3.467993542086333
+      },
+      "whisper": {
+        "transcript": "हम बहुत से लोग छोड़ों केटिगरी का पाथ इसलिए बन जाते हैं क्योंकि हम कंडिशन के परफेक्ट होने की वे",
+        "seconds": 0.406376542057842
+      }
+    }
+  ]
+}
